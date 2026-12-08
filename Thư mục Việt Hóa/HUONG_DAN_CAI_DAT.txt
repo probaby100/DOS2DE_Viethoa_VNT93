@@ -1,0 +1,50 @@
+﻿===============================================================================
+  DIVINITY: ORIGINAL SIN 2 DEFINITIVE EDITION — VIỆT HÓA
+  Gộp chung 3 chế độ: TIẾNG VIỆT 100 | TIẾNG VIỆT 50 | ENGLISH (Gốc)
+  KHÔNG ghi đè file game gốc • KHÔNG xung đột Script Extender (DXGI.dll)
+===============================================================================
+
+1. CÁCH CÀI ĐẶT (3 GIÂY — KHÔNG GHI ĐÈ DATA GAME):
+   - Cách nhanh: Copy thư mục 'DefEd' vào thẳng thư mục gốc của game
+     (nơi chứa sẵn thư mục DefEd\bin\EoCApp.exe).
+   - Hoặc copy trực tiếp 2 mục sau vào <Thư mục game>\DefEd\bin\:
+       1) version.dll
+       2) Thư mục DOS2VietHoa\
+   - Giữ ngôn ngữ game mặc định là English (không cần sửa language.lsx,
+     không cần giải nén hay chép bất kỳ file nào vào DefEd\Data\).
+
+2. SỬ DỤNG TRONG GAME:
+   - Lần đầu vào Menu chính, bảng chọn sẽ tự hiện 1 lần để bạn bấm chọn:
+       * TIẾNG VIỆT 100 : Việt hóa trọn vẹn 100%.
+       * TIẾNG VIỆT 50  : Hội thoại & cốt truyện tiếng Việt, giữ tên riêng &
+                          thuật ngữ gốc tiếng Anh.
+       * ENGLISH (Gốc)  : Tiếng Anh nguyên bản của game.
+   - Đổi PHÔNG CHỮ trong bảng Ctrl + F10 (tự lưu vào config.ini, mở lại game để áp dụng):
+       * Be Vietnam Pro               : Không chân, hiện đại, sắc nét.
+       * Quadraat (Phông gốc Việt hóa): Phông có chân nguyên bản DOS2 đã vẽ
+                                        đầy đủ 134 dấu tiếng Việt.
+       * Tự thêm phông ngoài          : Tạo thư mục mới trong
+         DefEd\bin\DOS2VietHoa\fonts\<TênPhông>\ rồi thả file .ttf vào,
+         bấm F11 hoặc mở lại game là hiện nút chọn ngay.
+   - Phím tắt trong game (có thể đổi trong DefEd\bin\DOS2VietHoa\config.ini):
+       * Ctrl + F10 : Mở / Đóng bảng chọn bằng chuột.
+       * F9         : Đổi nhanh qua lại Tiếng Việt / English.
+       * F11        : Tải lại bản dịch không cần tắt game.
+       * ESC        : Đóng bảng chọn.
+   - Lưu ý: Sau khi đổi chế độ, chữ mới sẽ cập nhật ngay khi bạn mở lại
+     hội thoại, mở lại bảng menu/túi đồ hoặc di chuột vào tooltip kỹ năng/vật phẩm.
+     Lựa chọn được tự động lưu vào config.ini cho các lần chơi sau.
+
+3. ĐẶC ĐIỂM KỸ THUẬT:
+   - Đóng gói gọn nhẹ toàn bộ 92.327 chuỗi (cả 4 nhánh xưng hô giới tính
+     Nam/Nữ, phụ đề cutscene và chỉ số .lsb) vào 1 file dos2_viethoa.d2vh (~18 MB),
+     nạp nhẹ và tra cứu tức thì.
+   - Font tiếng Việt BeVietnamPro + màn hình chờ Việt hóa được chuyển hướng ảo,
+     giữ thư mục DefEd\Data\ nguyên vẹn 100%.
+   - Dùng proxy version.dll (chỉ kích hoạt trong EoCApp.exe), tương thích song song
+     với Norbyte Script Extender (DXGI.dll), ReShade và các mod Steam Workshop.
+   - Nhật ký kiểm tra hoạt động nằm tại: DefEd\bin\DOS2VietHoa\dos2_viethoa.log
+
+4. GỠ CÀI ĐẶT SẠCH 100%:
+   - Chỉ cần xóa 2 mục trong DefEd\bin\: file 'version.dll' và thư mục 'DOS2VietHoa'.
+   - Game lập tức trở về nguyên bản, không sót bất kỳ dấu vết nào.
