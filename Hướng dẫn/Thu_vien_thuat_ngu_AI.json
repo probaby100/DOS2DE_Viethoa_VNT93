@@ -1,0 +1,5106 @@
+[
+  {
+    "term_en": "Rivellon",
+    "trans_100": "Rivellon",
+    "trans_50": "Rivellon",
+    "category": "Lore & Cosmology",
+    "context_description": "Thế giới giả tưởng chính nơi diễn ra toàn bộ cốt truyện Divinity: Original Sin 2. Giữ nguyên tên riêng ở cả hai bản.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nemesis",
+    "trans_100": "Nemesis",
+    "trans_50": "Nemesis",
+    "category": "Lore & Cosmology",
+    "context_description": "Cõi quỷ nơi xuất thân của ác quỷ Adramahlihk và đồng loại. Giữ nguyên tên riêng ở cả hai bản.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source",
+    "trans_100": "Nguồn Cội",
+    "trans_50": "Source",
+    "category": "Lore & Cosmology",
+    "context_description": "Nguồn năng lượng nguyên thủy của sự sống và thực tại, đồng thời cấu tạo nên Bức Màn Ngăn Cách giữa Rivellon với Hư Không. Phân biệt rõ với từ thông thường 'source' (nguồn tin, nguồn gốc).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sourcerer",
+    "trans_100": "Phù Thủy Nguồn",
+    "trans_50": "Sourcerer",
+    "category": "Lore & Cosmology",
+    "context_description": "Người phàm có khả năng cảm nhận và điều khiển Nguồn Cội, bị Giáo Đoàn Thần Thánh săn lùng vì dùng Nguồn Cội làm suy yếu Bức Màn Ngăn Cách và thu hút Sinh Vật Hư Không.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sourcery",
+    "trans_100": "Thuật Nguồn Cội",
+    "trans_50": "Sourcery",
+    "category": "Lore & Cosmology",
+    "context_description": "Phép thuật vận hành bằng Nguồn Cội, bị Giáo Đoàn Thần Thánh coi là tội lỗi nguy hiểm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Godwoken",
+    "trans_100": "Người Được Thần Chọn",
+    "trans_50": "Godwoken",
+    "category": "Lore & Cosmology",
+    "context_description": "Phù Thủy Nguồn được một trong Bảy Vị Thần đánh thức và chọn làm ứng viên vượt qua thử thách để vươn tới Ngôi Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Void",
+    "trans_100": "Hư Không",
+    "trans_50": "The Void",
+    "category": "Lore & Cosmology",
+    "context_description": "Vùng tối vô định nằm bên ngoài Bức Màn Ngăn Cách, nơi Vua Thần và phần còn lại của Tộc Vĩnh Hằng bị đày ải.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Voidwoken",
+    "trans_100": "Sinh Vật Hư Không",
+    "trans_50": "Voidwoken",
+    "category": "Lore & Cosmology",
+    "context_description": "Những Tộc Vĩnh Hằng bị lưu đày sang Hư Không rồi biến dị thành quái vật và sứ giả kinh hoàng, tìm cách xé toạc thực tại. Khi ghép tên quái cụ thể (như Voidwoken Kraken), đặt 'Hư Không' sau danh từ chính: 'Kraken Hư Không'.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Divine",
+    "trans_100": "Đấng Thần Thánh",
+    "trans_50": "The Divine",
+    "category": "Lore & Cosmology",
+    "context_description": "Tước hiệu của người phàm thăng hoa thành hóa thân sống đại diện cho Bảy Vị Thần cai quản Rivellon, gần nhất là Lucian.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Divine One",
+    "trans_100": "Đấng Thần Thánh",
+    "trans_50": "Divine One",
+    "category": "Lore & Cosmology",
+    "context_description": "Cách gọi trang trọng khác dành cho Đấng Thần Thánh, lãnh đạo tối cao của Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Divinity",
+    "trans_100": "Ngôi Thần",
+    "trans_50": "Divinity",
+    "category": "Lore & Cosmology",
+    "context_description": "Quyền năng và địa vị tối thượng của Đấng Thần Thánh mà những Người Được Thần Chọn tranh đoạt xuyên suốt trò chơi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Seven Gods",
+    "trans_100": "Bảy Vị Thần",
+    "trans_50": "The Seven Gods",
+    "category": "Lore & Cosmology",
+    "context_description": "Bảy kẻ thuộc Tộc Vĩnh Hằng đã đánh cắp Nguồn Cội, đày ải đồng loại vào Hư Không rồi tự phong thần và tạo ra các chủng tộc phàm trần: Rhalic, Tir-Cendelius, Duna, Zorl-Stissa, Vrogir, Xantezza và Amadia.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Seven",
+    "trans_100": "Bảy Vị Thần",
+    "trans_50": "The Seven",
+    "category": "Lore & Cosmology",
+    "context_description": "Cách gọi rút gọn chỉ Bảy Vị Thần của Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Seven Lords",
+    "trans_100": "Bảy Lãnh Chúa",
+    "trans_50": "Seven Lords",
+    "category": "Lore & Cosmology",
+    "context_description": "Danh xưng ban đầu của Bảy Vị Thần khi họ còn là bảy quý tộc thuộc Tộc Vĩnh Hằng dưới trướng Vua Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "God King",
+    "trans_100": "Vua Thần",
+    "trans_50": "God King",
+    "category": "Lore & Cosmology",
+    "context_description": "Vị vua cũ của Tộc Vĩnh Hằng bị Bảy Vị Thần phản bội và đày vào Hư Không, nay thống lĩnh Sinh Vật Hư Không và Hội Vòng Đen để báo thù.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Covenant",
+    "trans_100": "Giao Ước",
+    "trans_50": "The Covenant",
+    "category": "Lore & Cosmology",
+    "context_description": "Lời thề trung thành tuyệt đối với Vua Thần, ban sức mạnh hắc ám cùng khả năng hồi sinh đổi lấy sự nô dịch linh hồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sworn",
+    "trans_100": "Kẻ Thề Nguyền",
+    "trans_50": "Sworn",
+    "category": "Lore & Cosmology",
+    "context_description": "Người đã lập Giao Ước phụng sự Vua Thần (như Windego, Lãnh Chúa Kemm, hoặc nhân vật Xác Sống của người chơi). Chỉ có thể giải trói bằng Kiếm Phá Lời Thề.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Swornbreaker",
+    "trans_100": "Kiếm Phá Lời Thề",
+    "trans_50": "Swornbreaker",
+    "category": "Lore & Cosmology",
+    "context_description": "Thanh trọng kiếm cổ đại duy nhất đủ sức cắt đứt Giao Ước của Vua Thần mà không cần giết người mang lời thề.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hall of Echoes",
+    "trans_100": "Sảnh Vọng Âm",
+    "trans_50": "Hall of Echoes",
+    "category": "Lore & Cosmology",
+    "context_description": "Cõi âm nơi linh hồn người chết tìm về sau khi lìa đời, thực chất là nơi Bảy Vị Thần hấp thụ Nguồn Cội và ký ức từ tín đồ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Aeteran",
+    "trans_100": "Aeteran",
+    "trans_50": "Aeteran",
+    "category": "Lore & Cosmology",
+    "context_description": "Cổ vật Tộc Vĩnh Hằng cực kỳ nguy hiểm được chế tạo để hút cạn Nguồn Cội quy mô lớn, thậm chí hút khô sức mạnh của Bảy Vị Thần. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Deathfog",
+    "trans_100": "Sương Tử Thần",
+    "trans_50": "Deathfog",
+    "category": "Lore & Cosmology",
+    "context_description": "Vũ khí hủy diệt dạng sương mù xanh đen đặc quánh, đoạt mạng mọi sinh vật sống ngay khi chạm phải nhưng không gây hại cho Xác Sống.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Collar",
+    "trans_100": "Vòng Khóa Nguồn",
+    "trans_50": "Source Collar",
+    "category": "Lore & Cosmology",
+    "context_description": "Chiếc vòng sắt nặng nề Giáo Đoàn Thần Thánh khóa vào cổ Phù Thủy Nguồn để phong ấn khả năng thi triển Thuật Nguồn Cội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shrieker",
+    "trans_100": "Kẻ Thét Gào",
+    "trans_50": "Shrieker",
+    "category": "Lore & Cosmology",
+    "context_description": "Phù Thủy Nguồn bị Giáo Đoàn Thần Thánh tra tấn, đóng cọc và biến thành trụ phòng thủ sống bắn tia hủy diệt ai mang Nguồn Cội đến gần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Silent Monk",
+    "trans_100": "Tu Sĩ Câm Lặng",
+    "trans_50": "Silent Monk",
+    "category": "Lore & Cosmology",
+    "context_description": "Phù Thủy Nguồn bị tẩy sạch tàn bạo mọi dấu vết Nguồn Cội, mất hết ký ức, cảm xúc và ý chí, trở thành nô lệ ngoan ngoãn của Giáo Đoàn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Meistr",
+    "trans_100": "Bậc Thầy",
+    "trans_50": "Meistr",
+    "category": "Lore & Cosmology",
+    "context_description": "Danh xưng cổ ở Rivellon dành cho người dẫn đường giàu kinh nghiệm huấn luyện Phù Thủy Nguồn, tiêu biểu là Bậc Thầy Siva.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Meister",
+    "trans_100": "Bậc Thầy",
+    "trans_50": "Meister",
+    "category": "Lore & Cosmology",
+    "context_description": "Biến thể chính tả của Meistr, dùng để gọi người thầy hoặc bậc lão luyện trong một lĩnh vực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Eternal",
+    "trans_100": "Người Vĩnh Hằng",
+    "trans_50": "Eternal",
+    "category": "Lore & Cosmology",
+    "context_description": "Cá thể thuộc chủng tộc thượng cổ từng cai trị vũ trụ trước khi các chủng tộc phàm trần ra đời (như Fane và Aetera).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Eternals",
+    "trans_100": "Tộc Vĩnh Hằng",
+    "trans_50": "Eternals",
+    "category": "Lore & Cosmology",
+    "context_description": "Chủng tộc cổ xưa văn minh vượt bậc từng sinh sống ở Rivellon trước khi bị Bảy Vị Thần phản bội và đày xuống Hư Không.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Veil",
+    "trans_100": "Bức Màn Ngăn Cách",
+    "trans_50": "The Veil",
+    "category": "Lore & Cosmology",
+    "context_description": "Hàng rào vũ trụ cấu thành từ Nguồn Cội thuần khiết ngăn cách thế giới phàm trần Rivellon với cõi Hư Không.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Master",
+    "trans_100": "Bậc Thầy Nguồn Cội",
+    "trans_50": "Source Master",
+    "category": "Lore & Cosmology",
+    "context_description": "Những Phù Thủy Nguồn lão luyện trên Bờ Biển Tử Thần có thể dạy nhân vật mở rộng giới hạn Điểm Nguồn Cội ở Hồi 2.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Hunter",
+    "trans_100": "Thợ Săn Nguồn Cội",
+    "trans_50": "Source Hunter",
+    "category": "Lore & Cosmology",
+    "context_description": "Thành viên hội cổ xưa chuyên săn lùng và tiêu diệt Thuật Nguồn Cội biến chất trong lịch sử Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Ritual",
+    "trans_100": "Nghi Thức Nguồn Cội",
+    "trans_50": "Source Ritual",
+    "category": "Lore & Cosmology",
+    "context_description": "Nghi lễ đốt Rễ Đen trong tầng hầm Bậc Thầy Siva giúp Người Được Thần Chọn bước vào Sảnh Vọng Âm gặp vị thần bảo hộ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Well of Ascension",
+    "trans_100": "Giếng Thăng Hoa",
+    "trans_50": "Well of Ascension",
+    "category": "Lore & Cosmology",
+    "context_description": "Giếng Nguồn Cội cổ đại nằm sâu trong Học Viện Bảy Vị Thần trên Đảo Vô Danh, nơi quyết định kẻ xứng đáng kế thừa Ngôi Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Purge",
+    "trans_100": "Tẩy Nguồn Cội",
+    "trans_50": "Purge",
+    "category": "Lore & Cosmology",
+    "context_description": "Hành động rút cạn hoàn toàn Nguồn Cội khỏi một cá thể, biến họ thành Tu Sĩ Câm Lặng hoặc tiêu diệt Kẻ Thét Gào.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Hound",
+    "trans_100": "Chó Săn Nguồn Cội",
+    "trans_50": "Source Hound",
+    "category": "Lore & Cosmology",
+    "context_description": "Giống chó săn hung dữ được Pháp Quan huấn luyện để đánh hơi và truy bắt Phù Thủy Nguồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source King",
+    "trans_100": "Vua Nguồn Cội",
+    "trans_50": "Source King",
+    "category": "Lore & Cosmology",
+    "context_description": "Danh hiệu khét tiếng của bạo chúa cổ đại Braccus Rex.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Titan",
+    "trans_100": "Khổng Lồ Nguồn Cội",
+    "trans_50": "Source Titan",
+    "category": "Lore & Cosmology",
+    "context_description": "Thực thể khổng lồ bằng đá và Nguồn Cội cổ đại bảo vệ lăng mộ hoặc mật thất của Bảy Vị Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kraken",
+    "trans_100": "Kraken",
+    "trans_50": "Kraken",
+    "category": "Lore & Cosmology",
+    "context_description": "Thủy quái xúc tu khổng lồ thuộc Hư Không đánh chìm tàu Merryweather ở mở đầu và xuất hiện lại tại bến cảng Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dream Realm",
+    "trans_100": "Cõi Mộng",
+    "trans_50": "Dream Realm",
+    "category": "Lore & Cosmology",
+    "context_description": "Không gian siêu thực kết nối tâm trí các Người Dệt Mộng thuộc Đế Chế Người Thằn Lằn, nơi lưu giữ lời tiên tri và ký ức rồng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mother Tree",
+    "trans_100": "Cây Mẹ",
+    "trans_50": "Mother Tree",
+    "category": "Lore & Cosmology",
+    "context_description": "Cổ thụ linh thiêng trung tâm tâm linh và chính trị của Tộc Tiên, nằm trên Đảo Vô Danh, gắn chặt với tuyến truyện của Sebille.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ancestor Tree",
+    "trans_100": "Cây Tổ Tiên",
+    "trans_50": "Ancestor Tree",
+    "category": "Lore & Cosmology",
+    "context_description": "Cây linh hồn mà người Tộc Tiên hóa thành sau khi chết, lưu giữ ký ức của cả dòng tộc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Great Acorn",
+    "trans_100": "Quả Sồi Vĩ Đại",
+    "trans_50": "Great Acorn",
+    "category": "Lore & Cosmology",
+    "context_description": "Thảm họa tận thế hài hước mà Hiệp Sĩ Lora tin rằng sắp giáng xuống Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dragon Knight",
+    "trans_100": "Hiệp Sĩ Rồng",
+    "trans_50": "Dragon Knight",
+    "category": "Lore & Cosmology",
+    "context_description": "Chiến binh cổ đại mang dòng máu rồng trong truyền thuyết Rivellon, nổi bật qua dòng tộc Hoàng Tử Đỏ và Sadha.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blackroot",
+    "trans_100": "Rễ Đen",
+    "trans_50": "Blackroot",
+    "category": "Lore & Cosmology",
+    "context_description": "Thảo dược hiếm có mùi hắc mọc ở Đầm Lầy và Bờ Biển Tử Thần, dùng trong Nghi Thức Nguồn Cội để tiến vào Sảnh Vọng Âm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Soul-Forged",
+    "trans_100": "Hồn Ràng Buộc",
+    "trans_50": "Soul-Forged",
+    "category": "Lore & Cosmology",
+    "context_description": "Trạng thái hai linh hồn bị gắn chặt số mệnh với nhau, một người chết người kia cũng chịu tổn thương tương ứng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Archdemon",
+    "trans_100": "Đại Ác Quỷ",
+    "trans_50": "Archdemon",
+    "category": "Lore & Cosmology",
+    "context_description": "Thực thể quỷ tối cao đến từ cõi Nemesis, tiêu biểu là Adramahlihk.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Succubus",
+    "trans_100": "Quỷ Dụ Hoặc",
+    "trans_50": "Succubus",
+    "category": "Lore & Cosmology",
+    "context_description": "Ác quỷ mang hình hài quyến rũ chuyên thao túng cảm xúc và ham muốn, như Almira trước khi đào thoát khỏi Hội Vòng Đen.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lich",
+    "trans_100": "Pháp Sư Xương",
+    "trans_50": "Lich",
+    "category": "Lore & Cosmology",
+    "context_description": "Pháp sư tử linh bất tử giấu linh hồn trong Bình Chứa Hồn để tránh cái chết.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Creation",
+    "trans_100": "Cõi Tạo Hóa",
+    "trans_50": "Creation",
+    "category": "Lore & Cosmology",
+    "context_description": "Toàn bộ vũ trụ vật chất do Nguồn Cội duy trì ở phía bên này Bức Màn Ngăn Cách.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Spirit",
+    "trans_100": "Linh Hồn",
+    "trans_50": "Linh Hồn",
+    "category": "Lore & Cosmology",
+    "context_description": "Hồn ma người chết còn vương vấn ở Rivellon, chỉ nhìn thấy và trò chuyện được khi bật Nhãn Quang Linh Hồn. Danh từ thường nên dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Divine Ascension",
+    "trans_100": "Thăng Hoa Ngôi Thần",
+    "trans_50": "Divine Ascension",
+    "category": "Lore & Cosmology",
+    "context_description": "Nghi lễ và cuộc chiến tối hậu để một Người Được Thần Chọn bước lên Ngôi Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Divine Order",
+    "trans_100": "Giáo Đoàn Thần Thánh",
+    "trans_50": "The Divine Order",
+    "category": "Factions & Organizations",
+    "context_description": "Tổ chức quân sự - tôn giáo tối cao do Lucian sáng lập; sau cái chết của ông, tổ chức này chuyên lùng bắt và giam giữ Phù Thủy Nguồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Divine Order",
+    "trans_100": "Giáo Đoàn Thần Thánh",
+    "trans_50": "Divine Order",
+    "category": "Factions & Organizations",
+    "context_description": "Dạng rút gọn không mạo từ của The Divine Order.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister",
+    "trans_100": "Pháp Quan",
+    "trans_50": "Magister",
+    "category": "Factions & Organizations",
+    "context_description": "Lực lượng chấp pháp và thẩm vấn chủ chốt của Giáo Đoàn Thần Thánh, nổi tiếng tàn nhẫn với Phù Thủy Nguồn. Không bao giờ thêm từ 'viên' phía trước.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magisters",
+    "trans_100": "Các Pháp Quan",
+    "trans_50": "Magisters",
+    "category": "Factions & Organizations",
+    "context_description": "Số nhiều chỉ lực lượng Pháp Quan thuộc Giáo Đoàn Thần Thánh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "White Magister",
+    "trans_100": "Pháp Quan Trắng",
+    "trans_50": "White Magister",
+    "category": "Factions & Organizations",
+    "context_description": "Tầng lớp Pháp Quan tinh nhuệ cấp cao mặc áo choàng trắng của Giáo Đoàn Thần Thánh, trung thành với Giám Mục Alexandar hoặc Dallis.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Red Magister",
+    "trans_100": "Pháp Quan Đỏ",
+    "trans_50": "Red Magister",
+    "category": "Factions & Organizations",
+    "context_description": "Lực lượng Pháp Quan áo đỏ cấp cơ sở làm nhiệm vụ canh gác, truy bắt và đàn áp Phù Thủy Nguồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "High Magister",
+    "trans_100": "Pháp Quan Tối Cao",
+    "trans_50": "High Magister",
+    "category": "Factions & Organizations",
+    "context_description": "Cấp bậc lãnh đạo cao nhất trong hàng ngũ Pháp Quan.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paladin",
+    "trans_100": "Hiệp Sĩ Thánh Chiến",
+    "trans_50": "Paladin",
+    "category": "Factions & Organizations",
+    "context_description": "Nhánh kỵ sĩ danh dự thuộc Giáo Đoàn Thần Thánh, thường mâu thuẫn với sự tàn bạo của các Pháp Quan.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paladins",
+    "trans_100": "Đội Hiệp Sĩ Thánh Chiến",
+    "trans_50": "Paladins",
+    "category": "Factions & Organizations",
+    "context_description": "Số nhiều chỉ tổ chức hoặc nhóm Hiệp Sĩ Thánh Chiến bảo vệ trật tự ở Bờ Biển Tử Thần và Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Seekers",
+    "trans_100": "Hội Người Tìm Kiếm",
+    "trans_50": "Seekers",
+    "category": "Factions & Organizations",
+    "context_description": "Nhóm kháng chiến gồm cựu thành viên Giáo Đoàn Thần Thánh và dân thường do Gareth lãnh đạo, hỗ trợ Người Được Thần Chọn trốn khỏi Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Seeker",
+    "trans_100": "Người Tìm Kiếm",
+    "trans_50": "Seeker",
+    "category": "Factions & Organizations",
+    "context_description": "Thành viên đơn lẻ thuộc Hội Người Tìm Kiếm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Black Ring",
+    "trans_100": "Hội Vòng Đen",
+    "trans_50": "Black Ring",
+    "category": "Factions & Organizations",
+    "context_description": "Giáo phái hắc ám cổ đại cuồng tín phụng sự Vua Thần, chuyên dùng tử linh thuật và âm mưu lật đổ trật tự Bảy Vị Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lone Wolves",
+    "trans_100": "Hội Sói Đơn Độc",
+    "trans_50": "Lone Wolves",
+    "category": "Factions & Organizations",
+    "context_description": "Băng lính đánh thuê và sát thủ khét tiếng khắp Rivellon hoạt động vì tiền, nơi Ifan ben-Mezd từng phục vụ trước đây.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ancient Empire",
+    "trans_100": "Đế Chế Cổ Đại",
+    "trans_50": "Ancient Empire",
+    "category": "Factions & Organizations",
+    "context_description": "Nền văn minh hùng mạnh và lâu đời của Người Thằn Lằn, chia thành nhiều Gia Tộc quý tộc đầy kiêu hãnh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lizard Empire",
+    "trans_100": "Đế Chế Người Thằn Lằn",
+    "trans_50": "Lizard Empire",
+    "category": "Factions & Organizations",
+    "context_description": "Cách gọi khác của Đế Chế Cổ Đại do Người Thằn Lằn cai trị.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "House of Shadows",
+    "trans_100": "Gia Tộc Bóng Tối",
+    "trans_50": "House of Shadows",
+    "category": "Factions & Organizations",
+    "context_description": "Tổ chức mật thám và sát thủ bí mật trong Đế Chế Người Thằn Lằn do Hoàng Tử Bóng Tối cầm đầu, đối thủ truyền kiếp của Hoàng Tử Đỏ và chủ cũ của Sebille.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "House of War",
+    "trans_100": "Gia Tộc Chiến Tranh",
+    "trans_50": "House of War",
+    "category": "Factions & Organizations",
+    "context_description": "Gia tộc quân sự cầm quyền đầy kiêu hãnh của Đế Chế Người Thằn Lằn, xuất thân của Hoàng Tử Đỏ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "House of Law",
+    "trans_100": "Gia Tộc Luật Pháp",
+    "trans_50": "House of Law",
+    "category": "Factions & Organizations",
+    "context_description": "Gia tộc nắm giữ hệ thống pháp chế và ngoại giao trong Đế Chế Cổ Đại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "House of Dreams",
+    "trans_100": "Gia Tộc Giấc Mơ",
+    "trans_50": "House of Dreams",
+    "category": "Factions & Organizations",
+    "context_description": "Gia tộc của các Người Dệt Mộng tiên tri trong Đế Chế Người Thằn Lằn, gắn với lời tiên tri về dòng máu rồng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "House of Man",
+    "trans_100": "Gia Tộc Phàm Nhân",
+    "trans_50": "House of Man",
+    "category": "Factions & Organizations",
+    "context_description": "Gia tộc quản lý giao thương và quan hệ với các chủng tộc bên ngoài Đế Chế Cổ Đại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "House of Pleasures",
+    "trans_100": "Gia Tộc Khoái Lạc",
+    "trans_50": "House of Pleasures",
+    "category": "Factions & Organizations",
+    "context_description": "Gia tộc nghệ thuật và hưởng lạc trong xã hội quý tộc Người Thằn Lằn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dreamers",
+    "trans_100": "Người Dệt Mộng",
+    "trans_50": "Dreamers",
+    "category": "Factions & Organizations",
+    "context_description": "Các nhà tiên tri huyền bí của Người Thằn Lằn có khả năng bước vào Cõi Mộng, như Brahmos, Stingtail và Sadha.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dreamer",
+    "trans_100": "Người Dệt Mộng",
+    "trans_50": "Dreamer",
+    "category": "Factions & Organizations",
+    "context_description": "Cá nhân Người Dệt Mộng trong văn hóa Người Thằn Lằn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Scions",
+    "trans_100": "Các Hậu Duệ",
+    "trans_50": "Scions",
+    "category": "Factions & Organizations",
+    "context_description": "Những nữ tư tế được chọn của Tộc Tiên mang sợi dây liên kết đặc biệt với Cây Mẹ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Scion",
+    "trans_100": "Hậu Duệ",
+    "trans_50": "Scion",
+    "category": "Factions & Organizations",
+    "context_description": "Nữ tư tế được Cây Mẹ chọn để kế thừa và dẫn dắt Tộc Tiên.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Prime Scion",
+    "trans_100": "Hậu Duệ Tối Cao",
+    "trans_50": "Prime Scion",
+    "category": "Factions & Organizations",
+    "context_description": "Người kế vị tối cao được Cây Mẹ chọn để trở thành Cây Mẹ mới, danh hiệu gắn với Sebille.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dwarven Kingdom",
+    "trans_100": "Vương Quốc Người Lùn",
+    "trans_50": "Dwarven Kingdom",
+    "category": "Factions & Organizations",
+    "context_description": "Vương quốc dưới lòng đất của Người Lùn hiện do Nữ Hoàng Justinia trị vì, nơi Quái Thú từng nổi dậy phản kháng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Knights of Drey",
+    "trans_100": "Hội Hiệp Sĩ Drey",
+    "trans_50": "Knights of Drey",
+    "category": "Factions & Organizations",
+    "context_description": "Hội hiệp sĩ loài sóc lập dị mà Hiệp Sĩ Lora đào thoát khỏi vì tin vào tận thế Quả Sồi Vĩ Đại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Four Sisters",
+    "trans_100": "Bốn Chị Em",
+    "trans_50": "The Four Sisters",
+    "category": "Factions & Organizations",
+    "context_description": "Nhóm thương nhân bí ẩn thuộc gói Quà Tặng Hàng Hiếm Nguồn Cội, chuyên bán vật liệu nâng cấp trang bị độc nhất lên đúng cấp độ nhân vật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Thieves' Guild",
+    "trans_100": "Hội Trộm Cắp",
+    "trans_50": "Thieves' Guild",
+    "category": "Factions & Organizations",
+    "context_description": "Mạng lưới đạo chích hoạt động dưới hệ thống cống ngầm thành phố Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Council of Seven",
+    "trans_100": "Hội Đồng Bảy Vị Thần",
+    "trans_50": "Council of Seven",
+    "category": "Factions & Organizations",
+    "context_description": "Hội đồng tối cao nơi Bảy Vị Thần ngự trị và bàn định vận mệnh Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rhalic",
+    "trans_100": "Rhalic",
+    "trans_50": "Rhalic",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, vị thần tạo hóa và bảo hộ Loài Người, gắn với nguyên tố Đất. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tir-Cendelius",
+    "trans_100": "Tir-Cendelius",
+    "trans_50": "Tir-Cendelius",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, vị thần tạo hóa và bảo hộ Tộc Tiên, gắn với nguyên tố Máu. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Duna",
+    "trans_100": "Duna",
+    "trans_50": "Duna",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, vị thần tạo hóa và bảo hộ Người Lùn, gắn với nguyên tố Khí. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Zorl-Stissa",
+    "trans_100": "Zorl-Stissa",
+    "trans_50": "Zorl-Stissa",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, nữ thần tạo hóa và bảo hộ Người Thằn Lằn, gắn với nguyên tố Lửa. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vrogir",
+    "trans_100": "Vrogir",
+    "trans_50": "Vrogir",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, vị thần tạo hóa và bảo hộ Tộc Orc, gắn với Sức Mạnh. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Xantezza",
+    "trans_100": "Xantezza",
+    "trans_50": "Xantezza",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, nữ thần tạo hóa và bảo hộ Tiểu Quỷ, gắn với Trí Tuệ. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Amadia",
+    "trans_100": "Amadia",
+    "trans_50": "Amadia",
+    "category": "Characters & Deities",
+    "context_description": "Một trong Bảy Vị Thần, nữ thần của Pháp Sư và Ma Thuật, người bảo trợ cho cả Xác Sống như Fane. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Red Prince",
+    "trans_100": "Hoàng Tử Đỏ",
+    "trans_50": "The Red Prince",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật Khởi Nguồn (Nam, Người Thằn Lằn): hoàng tử bị lưu đày khỏi Đế Chế Cổ Đại, kiêu ngạo, quý phái, truy tìm lời tiên tri về Công Chúa Đỏ và dòng máu rồng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sebille",
+    "trans_100": "Sebille",
+    "trans_50": "Sebille",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật Khởi Nguồn (Nữ, Tộc Tiên): cựu nô lệ sát thủ mang vết sẹo sống trên má, lạnh lùng, sắc bén, quyết báo thù Tên Chủ Nhân đã giam cầm cô. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ifan ben-Mezd",
+    "trans_100": "Ifan ben-Mezd",
+    "trans_50": "Ifan ben-Mezd",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật Khởi Nguồn (Nam, Loài Người): cựu Thập Tự Chinh và lính đánh thuê Hội Sói Đơn Độc từng trải, nặng gánh tội lỗi về vụ Sương Tử Thần giết hại Tộc Tiên. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lohse",
+    "trans_100": "Lohse",
+    "trans_50": "Lohse",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật Khởi Nguồn (Nữ, Loài Người): nhạc công lém lỉnh, hoạt bát nhưng bị Đại Ác Quỷ Adramahlihk chiếm giữ trong tâm trí. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fane",
+    "trans_100": "Fane",
+    "trans_50": "Fane",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật Khởi Nguồn (Nam, Xác Sống Tộc Vĩnh Hằng): học giả cổ đại kiêu kỳ, mỉa mai sắc sảo, vô tình mở đường cho thảm họa Hư Không hàng ngàn năm trước. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Beast",
+    "trans_100": "Quái Thú",
+    "trans_50": "Beast",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật Khởi Nguồn (Nam, Người Lùn, tên thật Marcus Miles): thuyền trưởng hải tặc kiêm thủ lĩnh nổi dậy bộc trực, hào sảng, chống lại chị họ mình là Nữ Hoàng Justinia.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Marcus Miles",
+    "trans_100": "Marcus Miles",
+    "trans_50": "Marcus Miles",
+    "category": "Characters & Deities",
+    "context_description": "Tên khai sinh quý tộc của Quái Thú trước khi bị Nữ Hoàng Justinia lưu đày. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Malady",
+    "trans_100": "Malady",
+    "trans_50": "Malady",
+    "category": "Characters & Deities",
+    "context_description": "Nữ bán quỷ bí ẩn, quyền năng và sắc sảo, chỉ huy tàu Quý Cô Báo Thù, nhiều lần cứu nguy và dẫn dắt Người Được Thần Chọn. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dallis",
+    "trans_100": "Dallis",
+    "trans_50": "Dallis",
+    "category": "Characters & Deities",
+    "context_description": "Nhân vật phản diện chủ chốt, chỉ huy khét tiếng của Giáo Đoàn Thần Thánh, mang biệt danh Búa Thép. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dallis the Hammer",
+    "trans_100": "Dallis Búa Thép",
+    "trans_50": "Dallis the Hammer",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng đầy đủ gắn liền với sự tàn nhẫn của Dallis khi nghiền nát Phù Thủy Nguồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Hammer",
+    "trans_100": "Búa Thép",
+    "trans_50": "The Hammer",
+    "category": "Characters & Deities",
+    "context_description": "Biệt danh gieo rắc kinh hoàng của Dallis trong Giáo Đoàn Thần Thánh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Alexandar",
+    "trans_100": "Alexandar",
+    "trans_50": "Alexandar",
+    "category": "Characters & Deities",
+    "context_description": "Con trai nuôi của Lucian, người đứng đầu Giáo Đoàn Thần Thánh, tự phụ và cuồng tín trong chiến dịch săn Phù Thủy Nguồn. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bishop Alexandar",
+    "trans_100": "Giám Mục Alexandar",
+    "trans_50": "Bishop Alexandar",
+    "category": "Characters & Deities",
+    "context_description": "Tước hiệu tôn giáo - quân sự của Alexandar khi chỉ huy Giáo Đoàn Thần Thánh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lucian",
+    "trans_100": "Lucian",
+    "trans_50": "Lucian",
+    "category": "Characters & Deities",
+    "context_description": "Cựu Đấng Thần Thánh của Rivellon, người có cái chết giả tạo châm ngòi cho cuộc tranh đoạt Ngôi Thần. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lucian the Divine",
+    "trans_100": "Lucian, Đấng Thần Thánh",
+    "trans_50": "Lucian the Divine",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng trọn vẹn của Lucian trong lịch sử và tôn giáo Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gareth",
+    "trans_100": "Gareth",
+    "trans_50": "Gareth",
+    "category": "Characters & Deities",
+    "context_description": "Thủ lĩnh chính trực của Hội Người Tìm Kiếm, đồng minh trung kiên giúp nhóm nhân vật trốn khỏi Pháo Đài Hoan Lạc. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Braccus Rex",
+    "trans_100": "Braccus Rex",
+    "trans_50": "Braccus Rex",
+    "category": "Characters & Deities",
+    "context_description": "Bạo chúa Vua Nguồn Cội tàn ác thời cổ đại, kẻ gieo rắc lời nguyền khắp Rivellon và ẩn mình dưới lớp vỏ Vredeman. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vredeman",
+    "trans_100": "Vredeman",
+    "trans_50": "Vredeman",
+    "category": "Characters & Deities",
+    "context_description": "Cố vấn trùm mũ bí ẩn luôn đi cạnh Dallis, thực chất là Braccus Rex hồi sinh. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tarquin",
+    "trans_100": "Tarquin",
+    "trans_50": "Tarquin",
+    "category": "Characters & Deities",
+    "context_description": "Pháp sư tử linh lập dị, cựu thành viên Hội Vòng Đen lên tàu Quý Cô Báo Thù hỗ trợ rèn lại thanh kiếm Anathema. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Jahan",
+    "trans_100": "Jahan",
+    "trans_50": "Jahan",
+    "category": "Characters & Deities",
+    "context_description": "Thợ săn ác quỷ bất tử lạnh lùng và ám ảnh báo thù tại Bờ Biển Tử Thần, từng xuất hiện từ Divinity: Original Sin 1. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Almira",
+    "trans_100": "Almira",
+    "trans_50": "Almira",
+    "category": "Characters & Deities",
+    "context_description": "Quỷ Dụ Hoặc trốn thoát khỏi Hội Vòng Đen cùng người tình Mihaly tại Đồi Thiên Đường, là một trong các Bậc Thầy Nguồn Cội. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mihaly",
+    "trans_100": "Mihaly",
+    "trans_50": "Mihaly",
+    "category": "Characters & Deities",
+    "context_description": "Người tình loài người trung thành của Almira, đi theo cô lên tàu Quý Cô Báo Thù. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sir Lora",
+    "trans_100": "Hiệp Sĩ Lora",
+    "trans_50": "Sir Lora",
+    "category": "Characters & Deities",
+    "context_description": "Chú sóc hiệp sĩ lập dị chạy trốn khỏi Hội Hiệp Sĩ Drey, bám theo nhóm người chơi khắp Rivellon để cảnh báo về Quả Sồi Vĩ Đại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Quercus",
+    "trans_100": "Quercus",
+    "trans_50": "Quercus",
+    "category": "Characters & Deities",
+    "context_description": "Chú mèo xương bất tử đóng vai chiến mã cho Hiệp Sĩ Lora. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Windego",
+    "trans_100": "Windego",
+    "trans_50": "Windego",
+    "category": "Characters & Deities",
+    "context_description": "Phù Thủy Nguồn bi kịch đã lập Giao Ước với Vua Thần và kích nổ Nguồn Cội làm đắm tàu Merryweather ở mở đầu game. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Sallow Man",
+    "trans_100": "Gã Mặt Vàng Vọt",
+    "trans_50": "The Sallow Man",
+    "category": "Characters & Deities",
+    "context_description": "Thủ lĩnh dị hợm và tàn bạo của Hội Vòng Đen trên Đảo Vô Danh, kẻ cuồng tín phụng sự Vua Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Adramahlihk",
+    "trans_100": "Adramahlihk",
+    "trans_50": "Adramahlihk",
+    "category": "Characters & Deities",
+    "context_description": "Đại Ác Quỷ tối cao từ cõi Nemesis đứng sau cơn ác mộng của Lohse, ẩn thân dưới lốt Bác Sĩ tại thành phố Arx. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Doctor",
+    "trans_100": "Bác Sĩ",
+    "trans_50": "The Doctor",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng trá hình đầy uy tín nhưng đáng sợ của Đại Ác Quỷ Adramahlihk tại Ngôi Nhà Đen ở Arx (khi nhân vật nói với giọng ghê sợ có thể dùng 'Gã Bác Sĩ').",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Saheila",
+    "trans_100": "Saheila",
+    "trans_50": "Saheila",
+    "category": "Characters & Deities",
+    "context_description": "Nữ tiên tri mù của Tộc Tiên có năng lực nhìn thấu vận mệnh, xuất hiện từ Pháo Đài Hoan Lạc đến Xưởng Cưa và Arx. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hannag",
+    "trans_100": "Hannag",
+    "trans_50": "Hannag",
+    "category": "Characters & Deities",
+    "context_description": "Phù Thủy Nguồn Người Thằn Lằn đầy ân hận từng góp phần chế tạo Sương Tử Thần, trú ẩn tại Rừng Tu Viện. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ryker",
+    "trans_100": "Ryker",
+    "trans_50": "Ryker",
+    "category": "Characters & Deities",
+    "context_description": "Pháp sư tử linh bất tử nham hiểm sống tại dinh thự ở Vườn Đá, thuê người chơi trộm Phiến Đá Cổ từ Hầm Mỏ Hố Đen. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mordus",
+    "trans_100": "Mordus",
+    "trans_50": "Mordus",
+    "category": "Characters & Deities",
+    "context_description": "Phù Thủy Nguồn Người Lùn sa ngã theo Hư Không, ẩn náu sâu trong Hang Kẻ Phá Tàu trên Bờ Biển Tử Thần. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lord Kemm",
+    "trans_100": "Lãnh Chúa Kemm",
+    "trans_50": "Lord Kemm",
+    "category": "Characters & Deities",
+    "context_description": "Tổng Chỉ Huy lực lượng Hiệp Sĩ Thánh Chiến tại Arx, bề ngoài uy nghiêm chính trực nhưng bí mật phụng sự Vua Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lord Linder Kemm",
+    "trans_100": "Lãnh Chúa Linder Kemm",
+    "trans_50": "Lord Linder Kemm",
+    "category": "Characters & Deities",
+    "context_description": "Tên và tước hiệu đầy đủ của Lãnh Chúa Kemm tại thành phố Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lady Kemm",
+    "trans_100": "Phu Nhân Kemm",
+    "trans_50": "Lady Kemm",
+    "category": "Characters & Deities",
+    "context_description": "Vợ của Lãnh Chúa Kemm, chủ nhân vườn trà quý tộc nổi tiếng ở Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arhu",
+    "trans_100": "Arhu",
+    "trans_50": "Arhu",
+    "category": "Characters & Deities",
+    "context_description": "Cố vấn trung thành kỳ cựu của Giáo Đoàn Thần Thánh, từng hóa mèo trong phần 1, bị Lãnh Chúa Kemm giam cầm trong hầm ngục ở Arx. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lord Arhu",
+    "trans_100": "Lãnh Chúa Arhu",
+    "trans_50": "Lord Arhu",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng trang trọng của Arhu khi giữ vai trò cố vấn cao cấp tại Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Karon",
+    "trans_100": "Karon",
+    "trans_50": "Karon",
+    "category": "Characters & Deities",
+    "context_description": "Kẻ Được Thần Chọn điên loạn bị nhốt sâu dưới Cống Ngầm Arx trong nhiệm vụ Sai Lầm Quá Khứ. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Karon, the Mistake",
+    "trans_100": "Karon, Kẻ Sai Lầm",
+    "trans_50": "Karon, the Mistake",
+    "category": "Characters & Deities",
+    "context_description": "Biệt danh đầy đủ của Karon khi bị giam giữ và giải phóng ở Cống Ngầm Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gratiana",
+    "trans_100": "Gratiana",
+    "trans_50": "Gratiana",
+    "category": "Characters & Deities",
+    "context_description": "Nữ tư tế bất tử ăn năn tại Thánh Đường Amadia, từng phục vụ bạo chúa Braccus Rex và nhờ người chơi tìm lại Bình Chứa Hồn. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Slane",
+    "trans_100": "Slane",
+    "trans_50": "Slane",
+    "category": "Characters & Deities",
+    "context_description": "Hiệp Sĩ Rồng hóa rồng băng bị phù thủy Radeka xiềng xích tại Đầm Lầy Hoang Vắng. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Slane the Winter Dragon",
+    "trans_100": "Slane, Rồng Mùa Đông",
+    "trans_50": "Slane the Winter Dragon",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng đầy đủ của Slane tại Hồi 1.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sadha",
+    "trans_100": "Sadha",
+    "trans_50": "Sadha",
+    "category": "Characters & Deities",
+    "context_description": "Công Chúa Đỏ — Người Dệt Mộng quyền quý của Người Thằn Lằn, người tình định mệnh trong lời tiên tri của Hoàng Tử Đỏ. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Red Princess",
+    "trans_100": "Công Chúa Đỏ",
+    "trans_50": "The Red Princess",
+    "category": "Characters & Deities",
+    "context_description": "Tước hiệu hoàng gia của Sadha trong Đế Chế Cổ Đại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Brahmos",
+    "trans_100": "Brahmos",
+    "trans_50": "Brahmos",
+    "category": "Characters & Deities",
+    "context_description": "Người Dệt Mộng lang thang nắm giữ manh mối về Công Chúa Đỏ trên Bờ Biển Tử Thần và Arx. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Brahmos the Wanderer",
+    "trans_100": "Brahmos Kẻ Lang Thang",
+    "trans_50": "Brahmos the Wanderer",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng đầy đủ của Người Dệt Mộng Brahmos.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Shadow Prince",
+    "trans_100": "Hoàng Tử Bóng Tối",
+    "trans_50": "The Shadow Prince",
+    "category": "Characters & Deities",
+    "context_description": "Thủ lĩnh tàn độc của Gia Tộc Bóng Tối trên Đảo Vô Danh, kẻ nắm giữ bài ca nô dịch Sebille và muốn tiêu diệt Cây Mẹ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Queen Justinia",
+    "trans_100": "Nữ Hoàng Justinia",
+    "trans_50": "Queen Justinia",
+    "category": "Characters & Deities",
+    "context_description": "Nữ hoàng của Vương Quốc Người Lùn và chị họ của Quái Thú, bị cận thần Isbeil thao túng trong âm mưu Sương Tử Thần ở Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Isbeil",
+    "trans_100": "Isbeil",
+    "trans_50": "Isbeil",
+    "category": "Characters & Deities",
+    "context_description": "Cố vấn nham hiểm của Nữ Hoàng Justinia, thực chất là Kẻ Thề Nguyền trung thành với Vua Thần âm mưu nhấn chìm Arx trong Sương Tử Thần. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister Reimond",
+    "trans_100": "Pháp Quan Reimond",
+    "trans_50": "Magister Reimond",
+    "category": "Characters & Deities",
+    "context_description": "Pháp Quan tàn nhẫn chỉ huy các chiến dịch tại Hố Đen và xuất hiện lại trong hầm ngục Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister Jonathan",
+    "trans_100": "Pháp Quan Jonathan",
+    "trans_50": "Magister Jonathan",
+    "category": "Characters & Deities",
+    "context_description": "Pháp Quan máu lạnh liên quan trực tiếp đến bi kịch gia đình Gareth trên Bờ Biển Tử Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Roost Anlon",
+    "trans_100": "Roost Anlon",
+    "trans_50": "Roost Anlon",
+    "category": "Characters & Deities",
+    "context_description": "Thủ lĩnh tàn bạo của băng Hội Sói Đơn Độc tại Xưởng Cưa, kẻ bắt cóc Saheila và treo thưởng truy sát Ifan. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Advocate",
+    "trans_100": "Kẻ Biện Hộ",
+    "trans_50": "The Advocate",
+    "category": "Characters & Deities",
+    "context_description": "Ác quỷ khôn ngoan ngự trị Đảo Trăng Máu, tay chân của Adramahlihk, đề nghị dạy Nguồn Cội đổi lấy việc tiêu diệt Hội Vòng Đen.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Alice Alisceon",
+    "trans_100": "Alice Alisceon",
+    "trans_50": "Alice Alisceon",
+    "category": "Characters & Deities",
+    "context_description": "Phù thủy xác sống rực lửa bị đóng đinh tại Rừng Tu Viện, trùm phụ nổi tiếng nguy hiểm bậc nhất Hồi 2. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Meistr Siva",
+    "trans_100": "Bậc Thầy Siva",
+    "trans_50": "Meistr Siva",
+    "category": "Characters & Deities",
+    "context_description": "Người dẫn đường kỳ cựu tại Gỗ Trôi, giải cứu và dạy nhóm Người Được Thần Chọn Nghi Thức Nguồn Cội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lohar",
+    "trans_100": "Lohar",
+    "trans_50": "Lohar",
+    "category": "Characters & Deities",
+    "context_description": "Ông trùm thế giới ngầm Người Lùn cai quản Quán Ngầm bên dưới Quán Bò Đen ở Gỗ Trôi. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "High Judge Orivand",
+    "trans_100": "Thẩm Phán Tối Cao Orivand",
+    "trans_50": "High Judge Orivand",
+    "category": "Characters & Deities",
+    "context_description": "Quan tòa cuồng tín điều hành các cuộc hành quyết và tẩy Nguồn Cội bên trong Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kniles the Flenser",
+    "trans_100": "Kniles Kẻ Lột Da",
+    "trans_50": "Kniles the Flenser",
+    "category": "Characters & Deities",
+    "context_description": "Pháp Quan biến thái chuyên mổ xẻ tù nhân và chế tạo quái vật thịt dưới Hầm Ngục Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Radeka",
+    "trans_100": "Radeka",
+    "trans_50": "Radeka",
+    "category": "Characters & Deities",
+    "context_description": "Phù thủy điên loạn giam cầm rồng băng Slane bằng Gậy Tẩy Nguồn Cội ở Đầm Lầy Hoang Vắng. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Radeka the Witch",
+    "trans_100": "Phù Thủy Radeka",
+    "trans_50": "Radeka the Witch",
+    "category": "Characters & Deities",
+    "context_description": "Danh xưng đầy đủ của phù thủy Radeka tại Hồi 1.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Griff",
+    "trans_100": "Griff",
+    "trans_50": "Griff",
+    "category": "Characters & Deities",
+    "context_description": "Tên đầu bếp kiêm trùm băng đảng cầm đầu khu chợ đen tại Khu Ổ Chuột Pháo Đài Hoan Lạc. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lord Withermoore",
+    "trans_100": "Lãnh Chúa Withermoore",
+    "trans_50": "Lord Withermoore",
+    "category": "Characters & Deities",
+    "context_description": "Linh hồn cựu chư hầu bị Braccus Rex nguyền rủa đóng đinh trong hang ngầm Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Stingtail",
+    "trans_100": "Stingtail",
+    "trans_50": "Stingtail",
+    "category": "Characters & Deities",
+    "context_description": "Người Dệt Mộng Người Thằn Lằn ngủ vùi trên bãi biển Pháo Đài Hoan Lạc, người có liên hệ với cả Hoàng Tử Đỏ, Sebille và Griff. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Aetera",
+    "trans_100": "Aetera",
+    "trans_50": "Aetera",
+    "category": "Characters & Deities",
+    "context_description": "Nữ Người Vĩnh Hằng bị phong ấn trong Đền Cổ dưới Hầm Mỏ Hố Đen, người giữ bí mật về quá khứ của Fane và cổ vật Aeteran. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Toymaker Sanders",
+    "trans_100": "Thợ Làm Đồ Chơi Sanders",
+    "trans_50": "Toymaker Sanders",
+    "category": "Characters & Deities",
+    "context_description": "Nghệ nhân chế tác búp bê cơ khí tài hoa tại Arx, nắm giữ bí mật mở lối vào Con Đường Máu và Lăng Mộ Lucian.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gwydian Rince",
+    "trans_100": "Gwydian Rince",
+    "trans_50": "Gwydian Rince",
+    "category": "Characters & Deities",
+    "context_description": "Chàng Phù Thủy Nguồn trẻ bị Pháp Quan treo trên giàn giáo giữa biển dầu và lửa ở Hố Đen. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dorotya",
+    "trans_100": "Dorotya",
+    "trans_50": "Dorotya",
+    "category": "Characters & Deities",
+    "context_description": "Người phụ nữ nhện bí ẩn trong Quán Ngầm Gỗ Trôi chuyên ban nụ hôn đánh đổi Thể Chất lấy Tượng Hồi Sinh Rực Sáng. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dorotya the Decadent",
+    "trans_100": "Dorotya Kẻ Sa Đọa",
+    "trans_50": "Dorotya the Decadent",
+    "category": "Characters & Deities",
+    "context_description": "Biệt danh đầy đủ của Dorotya trong Quán Ngầm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paladin Thom Hardwin",
+    "trans_100": "Hiệp Sĩ Thánh Chiến Thom Hardwin",
+    "trans_50": "Paladin Thom Hardwin",
+    "category": "Characters & Deities",
+    "context_description": "Chỉ huy đồn Hiệp Sĩ Thánh Chiến tại Đầu Cầu ở Bờ Biển Tử Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paladin Cork",
+    "trans_100": "Hiệp Sĩ Thánh Chiến Cork",
+    "trans_50": "Paladin Cork",
+    "category": "Characters & Deities",
+    "context_description": "Hiệp Sĩ Thánh Chiến dũng cảm bị các Pháp Quan vây đánh ngay bến cảng Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister Siwan",
+    "trans_100": "Pháp Quan Siwan",
+    "trans_50": "Magister Siwan",
+    "category": "Characters & Deities",
+    "context_description": "Nữ Pháp Quan hiếm hoi có lòng trắc ẩn trên tàu Merryweather ở màn mở đầu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister Julian",
+    "trans_100": "Pháp Quan Julian",
+    "trans_50": "Magister Julian",
+    "category": "Characters & Deities",
+    "context_description": "Chỉ huy đồn Pháp Quan tại thị trấn Gỗ Trôi ở Hồi 2.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister Yarrow",
+    "trans_100": "Pháp Quan Yarrow",
+    "trans_50": "Magister Yarrow",
+    "category": "Characters & Deities",
+    "context_description": "Nữ Pháp Quan đi tìm cha mình là Migo tại Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Migo",
+    "trans_100": "Migo",
+    "trans_50": "Migo",
+    "category": "Characters & Deities",
+    "context_description": "Cha của Pháp Quan Yarrow, bị biến dị thành kẻ điên loạn trên bãi biển Pháo Đài Hoan Lạc. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Trompdoy",
+    "trans_100": "Trompdoy",
+    "trans_50": "Trompdoy",
+    "category": "Characters & Deities",
+    "context_description": "Tên ảo thuật gia bất tử láu cá chuyên tạo ảo ảnh trêu chọc người chơi trong Hầm Mộ Braccus Rex. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Zaleskar",
+    "trans_100": "Zaleskar",
+    "trans_50": "Zaleskar",
+    "category": "Characters & Deities",
+    "context_description": "Thương nhân Xác Sống đứng bên cầu Đầm Lầy Hoang Vắng, đầu mối giao vũ khí của Hội Sói Đơn Độc cho Ifan. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sergeant Zrilla",
+    "trans_100": "Trung Sĩ Zrilla",
+    "trans_50": "Sergeant Zrilla",
+    "category": "Characters & Deities",
+    "context_description": "Nữ Người Thằn Lằn tuyển mộ lính đánh thuê đứng trên boong tàu Quý Cô Báo Thù.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Captain Sech Zapor",
+    "trans_100": "Thuyền Trưởng Sech Zapor",
+    "trans_50": "Captain Sech Zapor",
+    "category": "Characters & Deities",
+    "context_description": "Hồn ma hải tặc bị nguyền rủa gắn với bộ Giáp Thuyền Trưởng trong gói Bốn Cổ Vật Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Daeyena",
+    "trans_100": "Daeyena",
+    "trans_50": "Daeyena",
+    "category": "Characters & Deities",
+    "context_description": "Nữ chiến binh Tộc Tiên săn lùng và nuôi dưỡng bộ Giáp Nhiễm Độc trong gói Bốn Cổ Vật Rivellon. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Duna's Undertaker",
+    "trans_100": "Người Mai Táng Của Duna",
+    "trans_50": "Duna's Undertaker",
+    "category": "Characters & Deities",
+    "context_description": "Hóa thân kền kền bị nguyền rủa tại Vườn Đá gắn với nhiệm vụ bộ Giáp Kền Kền trong gói Bốn Cổ Vật Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Devourer",
+    "trans_100": "Kẻ Nuốt Chửng",
+    "trans_50": "The Devourer",
+    "category": "Characters & Deities",
+    "context_description": "Cổ long hắc ám gắn với bộ Giáp Kẻ Nuốt Chửng và trận chiến trùm cuối gói Bốn Cổ Vật Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Micheil Ros",
+    "trans_100": "Micheil Ros",
+    "trans_50": "Micheil Ros",
+    "category": "Characters & Deities",
+    "context_description": "Quý tộc Người Lùn giàu có ở Arx có tiệc cưới liên quan tới âm mưu của Nữ Hoàng Justinia. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magister Delorus",
+    "trans_100": "Pháp Quan Delorus",
+    "trans_50": "Magister Delorus",
+    "category": "Characters & Deities",
+    "context_description": "Pháp Quan bị thương trong Hầm Ngục Pháo Đài Hoan Lạc, nếu được cứu sẽ gặp lại trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Black Cat",
+    "trans_100": "Mèo Đen",
+    "trans_50": "Black Cat",
+    "category": "Characters & Deities",
+    "context_description": "Chú mèo đen trung thành đi theo người chơi ở Pháo Đài Hoan Lạc, nếu sống sót sẽ trở thành kỹ năng triệu hồi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Merryweather",
+    "trans_100": "Tàu Merryweather",
+    "trans_50": "The Merryweather",
+    "category": "Locations",
+    "context_description": "Con tàu tù nhân chở các Phù Thủy Nguồn tới Pháo Đài Hoan Lạc trong phần mở đầu Hồi 0.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Hold",
+    "trans_100": "Khoang Tàu",
+    "trans_50": "The Hold",
+    "category": "Locations",
+    "context_description": "Khoang giam dưới boong tàu Merryweather nơi nhân vật tỉnh dậy lúc đầu game.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Reaper's Eye",
+    "trans_100": "Mắt Tử Thần",
+    "trans_50": "Reaper's Eye",
+    "category": "Locations",
+    "context_description": "Hòn đảo nhà tù rộng lớn nơi diễn ra toàn bộ Hồi 1, bao gồm Pháo Đài Hoan Lạc và Đầm Lầy Hoang Vắng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy",
+    "trans_100": "Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy",
+    "category": "Locations",
+    "context_description": "Trại giam Phù Thủy Nguồn mang cái tên đầy mỉa mai của Giáo Đoàn Thần Thánh trên đảo Mắt Tử Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy Ghetto",
+    "trans_100": "Khu Ổ Chuột Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy Ghetto",
+    "category": "Locations",
+    "context_description": "Khu tập trung tù nhân đông đúc và nhếch nhác phía ngoài thành nội Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy Prison",
+    "trans_100": "Nhà Tù Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy Prison",
+    "category": "Locations",
+    "context_description": "Khu giam giữ kiên cố bên trong pháo đài do các Pháp Quan canh gác nghiêm ngặt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy Dungeon",
+    "trans_100": "Hầm Ngục Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy Dungeon",
+    "category": "Locations",
+    "context_description": "Tầng hầm tăm tối dưới nhà tù nơi Kniles Kẻ Lột Da tiến hành các thí nghiệm kinh dị.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy Arena",
+    "trans_100": "Đấu Trường Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy Arena",
+    "category": "Locations",
+    "context_description": "Đấu trường ngầm dưới Khu Ổ Chuột nơi tù nhân tranh danh hiệu Kẻ Độc Nhất để tháo Vòng Khóa Nguồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy Harbour",
+    "trans_100": "Bến Cảng Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy Harbour",
+    "category": "Locations",
+    "context_description": "Bến tàu phía đông pháo đài nơi các Pháp Quan tập kết tàu chở tù nhân và tiếp tế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Hollow Marshes",
+    "trans_100": "Đầm Lầy Hoang Vắng",
+    "trans_50": "The Hollow Marshes",
+    "category": "Locations",
+    "context_description": "Vùng đầm lầy hoang tàn đầy quái vật, di tích Braccus Rex và Kẻ Thét Gào bao quanh Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hollow Marshes",
+    "trans_100": "Đầm Lầy Hoang Vắng",
+    "trans_50": "Hollow Marshes",
+    "category": "Locations",
+    "context_description": "Dạng rút gọn không mạo từ của The Hollow Marshes.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sanctuary of Amadia",
+    "trans_100": "Thánh Đường Amadia",
+    "trans_50": "Sanctuary of Amadia",
+    "category": "Locations",
+    "context_description": "Căn cứ bí mật của Hội Người Tìm Kiếm giữa Đầm Lầy Hoang Vắng, nơi bức tượng nữ thần Amadia chở che cho người tị nạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gargoyle's Maze",
+    "trans_100": "Mê Cung Tượng Quỷ",
+    "trans_50": "Gargoyle's Maze",
+    "category": "Locations",
+    "context_description": "Mê cung giải đố đầy cạm bẫy ở đông nam Đầm Lầy Hoang Vắng dẫn vào Tháp Braccus Rex.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Braccus Rex's Tower",
+    "trans_100": "Tháp Braccus Rex",
+    "trans_50": "Braccus Rex's Tower",
+    "category": "Locations",
+    "context_description": "Tòa tháp đổ nát cổ xưa sau Mê Cung Tượng Quỷ chứa kho vũ khí và Bình Chứa Hồn của các nạn nhân Braccus Rex.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vault of Braccus Rex",
+    "trans_100": "Hầm Mộ Braccus Rex",
+    "trans_50": "Vault of Braccus Rex",
+    "category": "Locations",
+    "context_description": "Hầm ngầm đầy cạm bẫy và ảo ảnh của Trompdoy dưới Đầm Lầy Hoang Vắng, nơi lấy Đỉnh Mũ Bạo Chúa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Braccus Rex's Vault",
+    "trans_100": "Hầm Mộ Braccus Rex",
+    "trans_50": "Braccus Rex's Vault",
+    "category": "Locations",
+    "context_description": "Dạng sở hữu của Vault of Braccus Rex.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elf Cavern",
+    "trans_100": "Hang Tộc Tiên",
+    "trans_50": "Elf Cavern",
+    "category": "Locations",
+    "context_description": "Hang trú ẩn của Saheila và những tù nhân Tộc Tiên trong Pháo Đài Hoan Lạc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Lady Vengeance",
+    "trans_100": "Quý Cô Báo Thù",
+    "trans_50": "The Lady Vengeance",
+    "category": "Locations",
+    "context_description": "Chiến thuyền sống có linh hồn chạm khắc từ gỗ thần, trở thành căn cứ di động của nhóm từ cuối Hồi 1 đến hết game.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lady Vengeance",
+    "trans_100": "Quý Cô Báo Thù",
+    "trans_50": "Lady Vengeance",
+    "category": "Locations",
+    "context_description": "Dạng rút gọn không mạo từ của chiến thuyền The Lady Vengeance.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Reaper's Coast",
+    "trans_100": "Bờ Biển Tử Thần",
+    "trans_50": "Reaper's Coast",
+    "category": "Locations",
+    "context_description": "Vùng đất rộng lớn nhất game (Hồi 2), nơi nhóm truy tìm các Bậc Thầy Nguồn Cội để chuẩn bị đến Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Driftwood",
+    "trans_100": "Gỗ Trôi",
+    "trans_50": "Driftwood",
+    "category": "Locations",
+    "context_description": "Thị trấn cảng và trung tâm giao thương chính của Bờ Biển Tử Thần, nổi tiếng với mùi cá ươn và căng thẳng giữa dân thường với Pháp Quan.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Driftwood Square",
+    "trans_100": "Quảng Trường Gỗ Trôi",
+    "trans_50": "Driftwood Square",
+    "category": "Locations",
+    "context_description": "Khu chợ trung tâm náo nhiệt ở thị trấn Gỗ Trôi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Driftwood Fields",
+    "trans_100": "Cánh Đồng Gỗ Trôi",
+    "trans_50": "Driftwood Fields",
+    "category": "Locations",
+    "context_description": "Vùng nông trang phía bắc thị trấn Gỗ Trôi, nơi xảy ra cuộc chạm trán với lũ Sinh Vật Hư Không và Pháp Quan.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Driftwood Arena",
+    "trans_100": "Đấu Trường Gỗ Trôi",
+    "trans_50": "Driftwood Arena",
+    "category": "Locations",
+    "context_description": "Đấu trường ngầm dưới Quán Ngầm Gỗ Trôi với thử thách chiến đấu bịt mắt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Black Bull",
+    "trans_100": "Quán Bò Đen",
+    "trans_50": "The Black Bull",
+    "category": "Locations",
+    "context_description": "Quán rượu và nhà trọ trung tâm tại thị trấn Gỗ Trôi, có lối bí mật dẫn xuống Quán Ngầm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Undertavern",
+    "trans_100": "Quán Ngầm",
+    "trans_50": "Undertavern",
+    "category": "Locations",
+    "context_description": "Tụ điểm thế giới ngầm nhộn nhịp bên dưới Quán Bò Đen do ông trùm Lohar kiểm soát.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Meistr's House",
+    "trans_100": "Nhà Bậc Thầy",
+    "trans_50": "Meistr's House",
+    "category": "Locations",
+    "context_description": "Ngôi nhà của Bậc Thầy Siva ở Gỗ Trôi có tầng hầm bí mật thực hiện Nghi Thức Nguồn Cội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Stonegarden",
+    "trans_100": "Vườn Đá",
+    "trans_50": "Stonegarden",
+    "category": "Locations",
+    "context_description": "Nghĩa trang cổ rộng lớn ở phía đông Bờ Biển Tử Thần, nơi đặt dinh thự của Ryker và nhiều lăng mộ bí mật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ryker's Mansion",
+    "trans_100": "Dinh Thự Ryker",
+    "trans_50": "Ryker's Mansion",
+    "category": "Locations",
+    "context_description": "Tòa dinh thự âm u nằm giữa nghĩa trang Vườn Đá thuộc về pháp sư tử linh Ryker.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Blackpits",
+    "trans_100": "Hố Đen",
+    "trans_50": "The Blackpits",
+    "category": "Locations",
+    "context_description": "Vùng khai thác dầu mỏ và hầm mỏ đen kịt ở đông nam Bờ Biển Tử Thần do Pháp Quan kiểm soát.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blackpits",
+    "trans_100": "Hố Đen",
+    "trans_50": "Blackpits",
+    "category": "Locations",
+    "context_description": "Dạng rút gọn không mạo từ của The Blackpits.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blackpits Mines",
+    "trans_100": "Hầm Mỏ Hố Đen",
+    "trans_50": "Blackpits Mines",
+    "category": "Locations",
+    "context_description": "Hệ thống hầm mỏ sâu dưới Hố Đen nơi các Pháp Quan khai quật Đền Cổ của Tộc Vĩnh Hằng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ancient Temple",
+    "trans_100": "Đền Cổ",
+    "trans_50": "Ancient Temple",
+    "category": "Locations",
+    "context_description": "Ngôi đền Tộc Vĩnh Hằng chôn vùi dưới Hầm Mỏ Hố Đen, nơi gặp Aetera và giải câu đố Bảy Vị Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cloisterwood",
+    "trans_100": "Rừng Tu Viện",
+    "trans_50": "Cloisterwood",
+    "category": "Locations",
+    "context_description": "Khu rừng rậm âm u phía tây bắc Bờ Biển Tử Thần, nơi trú ẩn của Hannag, Jahan và phù thủy Alice Alisceon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bloodmoon Island",
+    "trans_100": "Đảo Trăng Máu",
+    "trans_50": "Bloodmoon Island",
+    "category": "Locations",
+    "context_description": "Hòn đảo sương mù quỷ ám phía bắc Bờ Biển Tử Thần, căn cứ của Kẻ Biện Hộ và Hội Vòng Đen.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paradise Downs",
+    "trans_100": "Đồi Thiên Đường",
+    "trans_50": "Paradise Downs",
+    "category": "Locations",
+    "context_description": "Thung lũng nông trang mang tên mỉa mai ở đông bắc Bờ Biển Tử Thần, nay hoang tàn vì Hư Không và là nơi ẩn náu của Almira.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sawmill",
+    "trans_100": "Xưởng Cưa",
+    "trans_50": "Sawmill",
+    "category": "Locations",
+    "context_description": "Xưởng gỗ kiên cố ở đông bắc Bờ Biển Tử Thần do băng Hội Sói Đơn Độc chiếm làm đại bản doanh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lone Wolf Sawmill",
+    "trans_100": "Xưởng Cưa Sói Đơn Độc",
+    "trans_50": "Lone Wolf Sawmill",
+    "category": "Locations",
+    "context_description": "Tên gọi cụ thể chỉ Xưởng Cưa nơi Roost Anlon giam giữ Saheila.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cullwoods Mill",
+    "trans_100": "Xưởng Cưa Cullwoods",
+    "trans_50": "Cullwoods Mill",
+    "category": "Locations",
+    "context_description": "Tên địa danh gốc của khu Xưởng Cưa trên Bờ Biển Tử Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Wrecker's Cave",
+    "trans_100": "Hang Kẻ Phá Tàu",
+    "trans_50": "Wrecker's Cave",
+    "category": "Locations",
+    "context_description": "Hang động ven biển đầy Sinh Vật Hư Không ở tây nam Bờ Biển Tử Thần, sào huyệt của Mordus.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shipwreck Beach",
+    "trans_100": "Bãi Đắm Tàu",
+    "trans_50": "Shipwreck Beach",
+    "category": "Locations",
+    "context_description": "Bãi biển đầy xác tàu vỡ phía tây nam Gỗ Trôi dẫn vào Hang Kẻ Phá Tàu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paladin Bridgehead",
+    "trans_100": "Đầu Cầu Hiệp Sĩ Thánh Chiến",
+    "trans_50": "Paladin Bridgehead",
+    "category": "Locations",
+    "context_description": "Tiền đồn kiên cố của các Hiệp Sĩ Thánh Chiến canh giữ cây cầu lớn phía đông Gỗ Trôi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Nameless Isle",
+    "trans_100": "Đảo Vô Danh",
+    "trans_50": "The Nameless Isle",
+    "category": "Locations",
+    "context_description": "Hòn đảo cổ xưa ẩn mình ngoài khơi (Hồi 3), nơi tọa lạc Học Viện Bảy Vị Thần và bảy ngôi đền thờ cổ đại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nameless Isle",
+    "trans_100": "Đảo Vô Danh",
+    "trans_50": "Nameless Isle",
+    "category": "Locations",
+    "context_description": "Dạng rút gọn không mạo từ của The Nameless Isle.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Academy of the Seven",
+    "trans_100": "Học Viện Bảy Vị Thần",
+    "trans_50": "Academy of the Seven",
+    "category": "Locations",
+    "context_description": "Phế tích cổ đại tối thượng trên Đảo Vô Danh chứa Giếng Thăng Hoa và Đấu Trường Của Kẻ Độc Nhất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lunar Shrine",
+    "trans_100": "Đền Mặt Trăng",
+    "trans_50": "Lunar Shrine",
+    "category": "Locations",
+    "context_description": "Cổng đá giải đố mặt trăng - mặt trời chặn lối vào Học Viện Bảy Vị Thần trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lunar Gate",
+    "trans_100": "Cổng Mặt Trăng",
+    "trans_50": "Lunar Gate",
+    "category": "Locations",
+    "context_description": "Cánh cổng bí mật mở ra từ Đền Mặt Trăng dẫn thẳng vào Học Viện Bảy Vị Thần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Rhalic",
+    "trans_100": "Đền Rhalic",
+    "trans_50": "Temple of Rhalic",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ thần Loài Người Rhalic trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Tir-Cendelius",
+    "trans_100": "Đền Tir-Cendelius",
+    "trans_50": "Temple of Tir-Cendelius",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ thần Tộc Tiên Tir-Cendelius, nơi đặt Cây Mẹ trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Duna",
+    "trans_100": "Đền Duna",
+    "trans_50": "Temple of Duna",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ thần Người Lùn Duna trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Zorl-Stissa",
+    "trans_100": "Đền Zorl-Stissa",
+    "trans_50": "Temple of Zorl-Stissa",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ nữ thần Người Thằn Lằn Zorl-Stissa trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Vrogir",
+    "trans_100": "Đền Vrogir",
+    "trans_50": "Temple of Vrogir",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ thần Tộc Orc Vrogir trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Xantezza",
+    "trans_100": "Đền Xantezza",
+    "trans_50": "Temple of Xantezza",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ nữ thần Tiểu Quỷ Xantezza chứa lối vào Cõi Bỏ Túi trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Temple of Amadia",
+    "trans_100": "Đền Amadia",
+    "trans_50": "Temple of Amadia",
+    "category": "Locations",
+    "context_description": "Ngôi đền thờ nữ thần Ma Thuật Amadia trên Đảo Vô Danh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pocket Realm",
+    "trans_100": "Cõi Bỏ Túi",
+    "trans_50": "Pocket Realm",
+    "category": "Locations",
+    "context_description": "Không gian cơ khí kỳ quặc do tộc Tiểu Quỷ tạo ra bên trong viên ngọc tại Đền Xantezza.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arx",
+    "trans_100": "Arx",
+    "trans_50": "Arx",
+    "category": "Locations",
+    "context_description": "Thủ đô tráng lệ và là khu vực cuối cùng (Hồi 4) nơi đặt Đại Thánh Đường và Lăng Mộ Lucian. Giữ nguyên tên riêng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Outskirts of Arx",
+    "trans_100": "Ngoại Ô Arx",
+    "trans_50": "Outskirts of Arx",
+    "category": "Locations",
+    "context_description": "Vùng ngoại thành đổ nát trước cổng thành Arx bị Sinh Vật Hư Không tấn công dữ dội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arx Cathedral",
+    "trans_100": "Đại Thánh Đường Arx",
+    "trans_50": "Arx Cathedral",
+    "category": "Locations",
+    "context_description": "Công trình tôn giáo uy nghiêm nhất thủ đô Arx, dẫn xuống Con Đường Máu và Lăng Mộ Lucian.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cathedral",
+    "trans_100": "Đại Thánh Đường",
+    "trans_50": "Cathedral",
+    "category": "Locations",
+    "context_description": "Cách gọi rút gọn của Đại Thánh Đường Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Path of Blood",
+    "trans_100": "Con Đường Máu",
+    "trans_50": "Path of Blood",
+    "category": "Locations",
+    "context_description": "Thử thách phán xét sự thuần khiết bên trong Đại Thánh Đường Arx chặn đường vào Lăng Mộ Lucian.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lucian's Tomb",
+    "trans_100": "Lăng Mộ Lucian",
+    "trans_50": "Lucian's Tomb",
+    "category": "Locations",
+    "context_description": "Nơi an nghỉ giả của Lucian nằm sâu dưới Đại Thánh Đường Arx, địa điểm diễn ra trận chiến định đoạt số phận Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tomb of Lucian",
+    "trans_100": "Lăng Mộ Lucian",
+    "trans_50": "Tomb of Lucian",
+    "category": "Locations",
+    "context_description": "Cách viết khác của Lucian's Tomb.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kemm's Vault",
+    "trans_100": "Hầm Kho Báu Kemm",
+    "trans_50": "Kemm's Vault",
+    "category": "Locations",
+    "context_description": "Hầm cất giữ cổ vật bảo mật cao bên dưới Dinh Thự Lãnh Chúa Kemm ở Arx, nơi giam giữ Lãnh Chúa Arhu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vault of Linder Kemm",
+    "trans_100": "Hầm Kho Báu Linder Kemm",
+    "trans_50": "Vault of Linder Kemm",
+    "category": "Locations",
+    "context_description": "Tên đầy đủ của Hầm Kho Báu Kemm tại Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lord Kemm's Mansion",
+    "trans_100": "Dinh Thự Lãnh Chúa Kemm",
+    "trans_50": "Lord Kemm's Mansion",
+    "category": "Locations",
+    "context_description": "Tòa dinh thự lộng lẫy của Tổng Chỉ Huy Hiệp Sĩ Thánh Chiến tại khu quý tộc Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Consulate",
+    "trans_100": "Lãnh Sự Quán",
+    "trans_50": "Consulate",
+    "category": "Locations",
+    "context_description": "Tòa nhà ngoại giao của các thế lực tại Arx, thường chỉ Lãnh Sự Quán Người Thằn Lằn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lizard Consulate",
+    "trans_100": "Lãnh Sự Quán Người Thằn Lằn",
+    "trans_50": "Lizard Consulate",
+    "category": "Locations",
+    "context_description": "Tòa đại sứ rực lửa Lửa Tử Linh của Đế Chế Cổ Đại tại Arx, nơi mở cổng vào Cõi Mộng tìm Sadha.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Black House",
+    "trans_100": "Ngôi Nhà Đen",
+    "trans_50": "The Black House",
+    "category": "Locations",
+    "context_description": "Dinh thự u ám tại Arx thuộc về Bác Sĩ (Adramahlihk), nơi diễn ra cao trào cốt truyện của Lohse.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arx Sewers",
+    "trans_100": "Cống Ngầm Arx",
+    "trans_50": "Arx Sewers",
+    "category": "Locations",
+    "context_description": "Hệ thống cống rãnh chằng chịt dưới lòng thành phố Arx, nơi ẩn náu của Hội Trộm Cắp, Isbeil và Karon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arx Barracks",
+    "trans_100": "Doanh Trại Arx",
+    "trans_50": "Arx Barracks",
+    "category": "Locations",
+    "context_description": "Tổng hành dinh của lực lượng Hiệp Sĩ Thánh Chiến và nhà giam tại trung tâm Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arx Harbour",
+    "trans_100": "Bến Cảng Arx",
+    "trans_50": "Arx Harbour",
+    "category": "Locations",
+    "context_description": "Cảng biển lớn phía tây nam Arx nơi con tàu chở Sương Tử Thần cập bến và Kraken phục kích.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Toymaker's Shop",
+    "trans_100": "Xưởng Đồ Chơi",
+    "trans_50": "Toymaker's Shop",
+    "category": "Locations",
+    "context_description": "Cửa tiệm cơ khí đầy búp bê sống của Thợ Làm Đồ Chơi Sanders tại Arx.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Human",
+    "trans_100": "Loài Người",
+    "trans_50": "Human",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc do thần Rhalic tạo ra, cân bằng, kiên cường và khéo giao tiếp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elf",
+    "trans_100": "Tộc Tiên",
+    "trans_50": "Elf",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc do thần Tir-Cendelius tạo ra, cao ráo, có khả năng ăn thịt xác chết để đọc ký ức người đã khuất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dwarf",
+    "trans_100": "Người Lùn",
+    "trans_50": "Dwarf",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc do thần Duna tạo ra, vạm vỡ, cứng cáp và lành nghề cơ khí, khai mỏ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lizard",
+    "trans_100": "Người Thằn Lằn",
+    "trans_50": "Lizard",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc do nữ thần Zorl-Stissa tạo ra, kiêu hãnh, sở hữu Đế Chế Cổ Đại và hơi thở lửa bẩm sinh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Undead",
+    "trans_100": "Xác Sống",
+    "trans_50": "Undead",
+    "category": "Races & Tags",
+    "context_description": "Thực thể xương cốt bất tử hồi phục nhờ Độc, chịu sát thương từ phép hồi máu, phải che mặt để dân thường không hoảng loạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Undead Human",
+    "trans_100": "Xác Sống Loài Người",
+    "trans_50": "Undead Human",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc tùy chọn Xác Sống mang bộ khung xương và kỹ năng chủng tộc Loài Người.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Undead Elf",
+    "trans_100": "Xác Sống Tộc Tiên",
+    "trans_50": "Undead Elf",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc tùy chọn Xác Sống mang bộ khung xương và kỹ năng chủng tộc Tộc Tiên.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Undead Dwarf",
+    "trans_100": "Xác Sống Người Lùn",
+    "trans_50": "Undead Dwarf",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc tùy chọn Xác Sống mang bộ khung xương và kỹ năng chủng tộc Người Lùn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Undead Lizard",
+    "trans_100": "Xác Sống Người Thằn Lằn",
+    "trans_50": "Undead Lizard",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc tùy chọn Xác Sống mang bộ khung xương và kỹ năng chủng tộc Người Thằn Lằn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Imp",
+    "trans_100": "Tiểu Quỷ",
+    "trans_50": "Imp",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc nhỏ bé lém lỉnh do nữ thần Xantezza tạo ra, bậc thầy máy móc và không gian.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Orc",
+    "trans_100": "Tộc Orc",
+    "trans_50": "Orc",
+    "category": "Races & Tags",
+    "context_description": "Chủng tộc hiếu chiến vạm vỡ do thần Vrogir tạo ra.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Scholar",
+    "trans_100": "Học Giả",
+    "trans_50": "Scholar",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật am hiểu lịch sử, cổ ngữ và nghiên cứu sách vở; mở khóa rất nhiều thoại giải đố. Lưu ý: khi gặp danh từ thường 'scholar' trong lời thoại Bản 50, dịch tự nhiên là 'học giả'.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mystic",
+    "trans_100": "Huyền Học",
+    "trans_50": "Mystic",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật nhạy cảm với thế giới tâm linh, thần linh và vết nứt thực tại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Noble",
+    "trans_100": "Quý Tộc",
+    "trans_50": "Noble",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật xuất thân quyền quý, ăn nói trang trọng và quen được phục tùng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Outlaw",
+    "trans_100": "Ngoài Vòng Pháp Luật",
+    "trans_50": "Outlaw",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật am hiểu thế giới ngầm, mánh khóe đường phố và tội phạm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Soldier",
+    "trans_100": "Chiến Binh",
+    "trans_50": "Soldier",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật quen kỷ luật quân đội, chiến thuật và ngôn ngữ binh nghiệp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Jester",
+    "trans_100": "Kẻ Pha Trò",
+    "trans_50": "Jester",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật thích châm biếm, đùa cợt và tung ra các câu thoại hài hước bất ngờ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Barbarian",
+    "trans_100": "Kẻ Hoang Dã",
+    "trans_50": "Barbarian",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách nhân vật thẳng thừng, bộc trực và ưa giải quyết vấn đề bằng sức mạnh thô bạo.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Villain",
+    "trans_100": "Phản Diện",
+    "trans_50": "Villain",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách đặc biệt đạt được qua những hành động tàn nhẫn, ích kỷ hoặc phản bội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hero",
+    "trans_100": "Anh Hùng",
+    "trans_50": "Hero",
+    "category": "Races & Tags",
+    "context_description": "Thẻ tính cách đặc biệt đạt được qua những hành động nghĩa hiệp, cứu giúp kẻ yếu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Origin Character",
+    "trans_100": "Nhân Vật Khởi Nguồn",
+    "trans_50": "Origin Character",
+    "category": "Races & Tags",
+    "context_description": "Một trong 6 nhân vật có sẵn tiểu sử, cốt truyện riêng và thoại đặc thù (Hoàng Tử Đỏ, Sebille, Ifan, Lohse, Fane, Quái Thú).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Custom Character",
+    "trans_100": "Nhân Vật Tự Tạo",
+    "trans_50": "Custom Character",
+    "category": "Races & Tags",
+    "context_description": "Nhân vật do người chơi tự tùy biến ngoại hình, chủng tộc và thẻ tính cách từ đầu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Attribute",
+    "trans_100": "Thuộc Tính",
+    "trans_50": "Attribute",
+    "category": "Attributes & Abilities",
+    "context_description": "Nhóm 6 chỉ số cốt lõi của nhân vật: Sức Mạnh, Khéo Léo, Trí Tuệ, Thể Chất, Trí Nhớ, Nhạy Bén.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Strength",
+    "trans_100": "Sức Mạnh",
+    "trans_50": "Strength",
+    "category": "Attributes & Abilities",
+    "context_description": "Thuộc tính tăng sát thương vũ khí cận chiến hạng nặng, kỹ năng Chiến Trận và sức mang vác; yêu cầu cho giáp nặng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Finesse",
+    "trans_100": "Khéo Léo",
+    "trans_50": "Finesse",
+    "category": "Attributes & Abilities",
+    "context_description": "Thuộc tính tăng sát thương giáo, dao găm, cung, nỏ cùng kỹ năng Thợ Săn và Đạo Chích; yêu cầu cho giáp nhẹ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Intelligence",
+    "trans_100": "Trí Tuệ",
+    "trans_50": "Intelligence",
+    "category": "Attributes & Abilities",
+    "context_description": "Thuộc tính tăng sát thương gậy phép, đũa phép và các hệ phép nguyên tố; yêu cầu cho áo choàng pháp sư.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Constitution",
+    "trans_100": "Thể Chất",
+    "trans_50": "Constitution",
+    "category": "Attributes & Abilities",
+    "context_description": "Thuộc tính tăng lượng Sinh Lực tối đa và điều kiện cầm khiên.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Memory",
+    "trans_100": "Trí Nhớ",
+    "trans_50": "Memory",
+    "category": "Attributes & Abilities",
+    "context_description": "Thuộc tính mở rộng số Ô Ghi Nhớ để trang bị thêm kỹ năng chủ động trong chiến đấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Wits",
+    "trans_100": "Nhạy Bén",
+    "trans_50": "Wits",
+    "category": "Attributes & Abilities",
+    "context_description": "Thuộc tính tăng Tỷ Lệ Chí Mạng, Ưu Tiên Lượt và khả năng phát hiện bẫy, kho báu ẩn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Combat Ability",
+    "trans_100": "Kỹ Năng Chiến Đấu",
+    "trans_50": "Combat Ability",
+    "category": "Attributes & Abilities",
+    "context_description": "Nhóm kỹ năng mở khóa và cường hóa sức mạnh chiến đấu, gồm 10 hệ phép/võ thuật, vũ khí và phòng thủ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Aerotheurge",
+    "trans_100": "Thuật Khí",
+    "trans_50": "Aerotheurge",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu điều khiển không khí, sét điện và dịch chuyển vị trí; tăng sát thương Khí mỗi điểm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Geomancer",
+    "trans_100": "Thuật Đất",
+    "trans_50": "Geomancer",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu điều khiển đất đá, dầu, độc và gia cố Giáp Vật Lý; tăng sát thương Đất/Độc và hồi Giáp Vật Lý.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hydrosophist",
+    "trans_100": "Thuật Nước",
+    "trans_50": "Hydrosophist",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu điều khiển nước, băng, hồi máu và hồi Giáp Phép; tăng sát thương Nước và hiệu quả hồi phục.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Necromancer",
+    "trans_100": "Thuật Tử Linh",
+    "trans_50": "Necromancer",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu thao túng máu, thối rữa và triệu hồi xác chết; nội tại hút Sinh Lực theo sát thương gây lên máu địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Polymorph",
+    "trans_100": "Biến Hình",
+    "trans_50": "Polymorph",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu biến đổi cơ thể linh hoạt; mỗi điểm cộng trực tiếp 1 điểm Thuộc Tính tự do.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pyrokinetic",
+    "trans_100": "Thuật Lửa",
+    "trans_50": "Pyrokinetic",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu điều khiển lửa, sức nóng và bùa cường hóa; tăng sát thương Lửa mỗi điểm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Scoundrel",
+    "trans_100": "Đạo Chích",
+    "trans_50": "Scoundrel",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu dùng dao găm, cơ động và đâm lén; tăng tốc độ di chuyển và Hệ Số Chí Mạng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Summoning",
+    "trans_100": "Triệu Hồi",
+    "trans_50": "Summoning",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu gọi Hiện Thân và Vật Tổ nguyên tố; tăng Sinh Lực, giáp và sát thương cho mọi vật triệu hồi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Warfare",
+    "trans_100": "Chiến Trận",
+    "trans_50": "Warfare",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu cận chiến và khống chế vật lý; nhân trực tiếp toàn bộ sát thương Vật Lý của nhân vật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Huntsman",
+    "trans_100": "Thợ Săn",
+    "trans_50": "Huntsman",
+    "category": "Attributes & Abilities",
+    "context_description": "Hệ kỹ năng chiến đấu tầm xa bằng cung nỏ và chiếm vị trí; tăng mạnh sát thương khi tấn công từ Địa Thế Cao.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dual Wielding",
+    "trans_100": "Hai Vũ Khí",
+    "trans_50": "Dual Wielding",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng vũ khí tăng sát thương và tỷ lệ Né Tránh khi cầm hai vũ khí một tay cùng lúc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ranged",
+    "trans_100": "Tầm Xa",
+    "trans_50": "Ranged",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng vũ khí tăng sát thương và Tỷ Lệ Chí Mạng khi dùng cung hoặc nỏ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Single-Handed",
+    "trans_100": "Một Tay",
+    "trans_50": "Single-Handed",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng vũ khí tăng sát thương và Độ Chính Xác khi dùng vũ khí một tay kèm khiên hoặc tay trống.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Two-Handed",
+    "trans_100": "Hai Tay",
+    "trans_50": "Two-Handed",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng vũ khí tăng sát thương và Hệ Số Chí Mạng khi dùng vũ khí hai tay.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Leadership",
+    "trans_100": "Lãnh Đạo",
+    "trans_50": "Leadership",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng phòng thủ cộng Né Tránh và kháng nguyên tố cho đồng minh xung quanh (không áp dụng cho chính người sở hữu).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Perseverance",
+    "trans_100": "Kiên Cường",
+    "trans_50": "Perseverance",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng phòng thủ tự động hồi Giáp Vật Lý hoặc Giáp Phép sau khi thoát khỏi khống chế như Đóng Băng, Choáng, Đánh Ngã.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Retribution",
+    "trans_100": "Phản Đòn",
+    "trans_50": "Retribution",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng phòng thủ phản lại một phần sát thương nhận vào lên chính kẻ tấn công.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Civil Ability",
+    "trans_100": "Kỹ Năng Dân Sự",
+    "trans_50": "Civil Ability",
+    "category": "Attributes & Abilities",
+    "context_description": "Nhóm 7 kỹ năng phi chiến đấu phục vụ giao dịch, thám hiểm, đối thoại và lén lút.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bartering",
+    "trans_100": "Mặc Cả",
+    "trans_50": "Bartering",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự giúp mua đồ rẻ hơn và bán đồ được giá cao hơn với thương nhân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lucky Charm",
+    "trans_100": "Vận May",
+    "trans_50": "Lucky Charm",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự tăng cơ hội tìm thấy chiến lợi phẩm hiếm khi mở rương, thùng và túi đồ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Persuasion",
+    "trans_100": "Thuyết Phục",
+    "trans_50": "Persuasion",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự giúp thành công trong các lượt thuyết phục, đe dọa hoặc thương lượng hội thoại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Loremaster",
+    "trans_100": "Học Thức",
+    "trans_50": "Loremaster",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự cho phép giám định trang bị ẩn chỉ số và soi kỹ thông số, kháng tính của kẻ địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Telekinesis",
+    "trans_100": "Dịch Chuyển Từ Xa",
+    "trans_50": "Telekinesis",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự giúp nhấc, kéo hoặc di chuyển đồ vật nặng từ xa bất kể trọng lượng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sneaking",
+    "trans_100": "Lén Lút",
+    "trans_50": "Sneaking",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự thu hẹp tầm nhìn phát hiện của kẻ địch và tăng tốc độ di chuyển khi đang ẩn nấp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Thievery",
+    "trans_100": "Trộm Cắp",
+    "trans_50": "Thievery",
+    "category": "Attributes & Abilities",
+    "context_description": "Kỹ năng dân sự tăng khả năng mở khóa cửa, rương và móc túi nhân vật khác.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Talent",
+    "trans_100": "Thiên Phú",
+    "trans_50": "Talent",
+    "category": "Attributes & Abilities",
+    "context_description": "Đặc tính nội tại mạnh mẽ định hình lối chơi nhân vật, mở khóa dần khi lên cấp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Battlemage",
+    "trans_100": "Pháp Sư Chiến Trận",
+    "trans_50": "Battlemage",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu kết hợp đánh cận chiến Chiến Trận với Thuật Khí tầm gần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cleric",
+    "trans_100": "Tu Sĩ",
+    "trans_50": "Cleric",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu kết hợp phép hồi phục Thuật Nước với Thuật Tử Linh cận chiến.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Conjurer",
+    "trans_100": "Pháp Sư Triệu Hồi",
+    "trans_50": "Conjurer",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu chuyên Triệu Hồi Hiện Thân, Vật Tổ và hỗ trợ Lãnh Đạo.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Enchanter",
+    "trans_100": "Pháp Sư Yểm Thuật",
+    "trans_50": "Enchanter",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu chuyên khống chế đám đông bằng Thuật Nước và Thuật Khí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fighter",
+    "trans_100": "Đấu Sĩ",
+    "trans_50": "Fighter",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu tiền tuyến vững chắc dùng Chiến Trận và giáp đất Thuật Đất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Inquisitor",
+    "trans_100": "Thẩm Phán Dị Giáo",
+    "trans_50": "Inquisitor",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu cận chiến hung hãn kết hợp Chiến Trận và hút máu Thuật Tử Linh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Knight",
+    "trans_100": "Hiệp Sĩ",
+    "trans_50": "Knight",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu cầm vũ khí Hai Tay công phá mạnh với hệ Chiến Trận.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Metamorph",
+    "trans_100": "Kẻ Biến Hình",
+    "trans_50": "Metamorph",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu linh hoạt biến đổi thân thể bằng kỹ năng Biến Hình và vũ khí Hai Tay.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ranger",
+    "trans_100": "Xạ Thủ Hoang Dã",
+    "trans_50": "Ranger",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu dùng cung tầm xa với Thợ Săn kết hợp Thuật Lửa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rogue",
+    "trans_100": "Kẻ Đạo Chích",
+    "trans_50": "Rogue",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu sát thủ cầm hai dao găm, cơ động và đâm lén với hệ Đạo Chích.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shadowblade",
+    "trans_100": "Lưỡi Dao Bóng Tối",
+    "trans_50": "Shadowblade",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu kết hợp dao găm Đạo Chích với phép ẩn thân Biến Hình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Wayfarer",
+    "trans_100": "Kẻ Lữ Hành",
+    "trans_50": "Wayfarer",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu bắn cung Thợ Săn kết hợp khống chế bề mặt Thuật Đất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Witch",
+    "trans_100": "Phù Thủy",
+    "trans_50": "Witch",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu hắc ám kết hợp Thuật Tử Linh và Đạo Chích.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Wizard",
+    "trans_100": "Pháp Sư",
+    "trans_50": "Wizard",
+    "category": "Classes & Modes",
+    "context_description": "Lớp khởi đầu chuyên bùng nổ sát thương diện rộng bằng Thuật Lửa và Thuật Đất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Story Mode",
+    "trans_100": "Chế Độ Cốt Truyện",
+    "trans_50": "Story Mode",
+    "category": "Classes & Modes",
+    "context_description": "Độ khó nhẹ nhất tập trung hoàn toàn vào trải nghiệm cốt truyện, tăng mạnh sức mạnh cho nhóm người chơi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Explorer Mode",
+    "trans_100": "Chế Độ Khám Phá",
+    "trans_50": "Explorer Mode",
+    "category": "Classes & Modes",
+    "context_description": "Độ khó thư giãn với kẻ địch giảm chỉ số và người chơi được tăng Sinh Lực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Classic Mode",
+    "trans_100": "Chế Độ Cổ Điển",
+    "trans_50": "Classic Mode",
+    "category": "Classes & Modes",
+    "context_description": "Độ khó tiêu chuẩn cân bằng đúng như nhà phát triển thiết kế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tactician Mode",
+    "trans_100": "Chế Độ Chiến Thuật",
+    "trans_50": "Tactician Mode",
+    "category": "Classes & Modes",
+    "context_description": "Độ khó cao dành cho người chơi kinh nghiệm, kẻ địch thông minh hơn, nhiều giáp, máu và kỹ năng hơn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Honour Mode",
+    "trans_100": "Chế Độ Danh Dự",
+    "trans_50": "Honour Mode",
+    "category": "Classes & Modes",
+    "context_description": "Độ khó khắc nghiệt nhất ngang Chế Độ Chiến Thuật nhưng chỉ có đúng 1 tệp lưu; cả nhóm chết sẽ xóa vĩnh viễn tệp lưu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Game Master Mode",
+    "trans_100": "Chế Độ Quản Trò",
+    "trans_50": "Game Master Mode",
+    "category": "Classes & Modes",
+    "context_description": "Chế độ nhập vai bàn giấy cho phép một Quản Trò tự thiết kế chiến dịch và dẫn chuyện trực tiếp cho nhóm bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arena Mode",
+    "trans_100": "Chế Độ Đấu Trường",
+    "trans_50": "Arena Mode",
+    "category": "Classes & Modes",
+    "context_description": "Chế độ đối kháng PvP theo lượt trên các bản đồ đấu trường chuyên biệt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Definitive Edition",
+    "trans_100": "Phiên Bản Hoàn Thiện",
+    "trans_50": "Definitive Edition",
+    "category": "Classes & Modes",
+    "context_description": "Phiên bản nâng cấp toàn diện của Divinity: Original Sin 2 với Hồi 4 Arx viết lại, chế độ Cốt Truyện và các Gói Quà Tặng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gift Bag",
+    "trans_100": "Gói Quà Tặng",
+    "trans_50": "Gift Bag",
+    "category": "Classes & Modes",
+    "context_description": "Các bản mở rộng tính năng và chỉnh sửa miễn phí chính thức từ Larian Studios bật/tắt ngay trong menu trò chơi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Larian Modifications",
+    "trans_100": "Tùy Chỉnh Của Larian",
+    "trans_50": "Larian Modifications",
+    "category": "Classes & Modes",
+    "context_description": "Mục menu trong game nơi bật hoặc tắt các tính năng Gói Quà Tặng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lone Wolf",
+    "trans_100": "Sói Đơn Độc",
+    "trans_50": "Lone Wolf",
+    "category": "Talents",
+    "context_description": "Thiên phú cho nhóm tối đa 2 thành viên: tăng mạnh Điểm Hành Động, Sinh Lực, Giáp và nhân đôi điểm cộng Thuộc Tính/Kỹ Năng Chiến Đấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Glass Cannon",
+    "trans_100": "Pháo Thủy Tinh",
+    "trans_50": "Glass Cannon",
+    "category": "Talents",
+    "context_description": "Thiên phú cho hồi đầy Điểm Hành Động mỗi lượt, nhưng Giáp Vật Lý và Giáp Phép không còn chặn hiệu ứng khống chế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Executioner",
+    "trans_100": "Đao Phủ",
+    "trans_50": "Executioner",
+    "category": "Talents",
+    "context_description": "Thiên phú hồi ngay +2 Điểm Hành Động sau khi kết liễu một mục tiêu (1 lần/lượt). Không dùng chung với Quân Tốt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Pawn",
+    "trans_100": "Quân Tốt",
+    "trans_50": "The Pawn",
+    "category": "Talents",
+    "context_description": "Thiên phú cho 1 Điểm Hành Động di chuyển miễn phí mỗi lượt. Không dùng chung với Đao Phủ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pet Pal",
+    "trans_100": "Bạn Loài Vật",
+    "trans_50": "Pet Pal",
+    "category": "Talents",
+    "context_description": "Thiên phú cho phép trò chuyện trực tiếp với mọi loài động vật khắp Rivellon, mở khóa vô số nhiệm vụ và lời thoại hài hước.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elemental Affinity",
+    "trans_100": "Hòa Hợp Nguyên Tố",
+    "trans_50": "Elemental Affinity",
+    "category": "Talents",
+    "context_description": "Thiên phú giảm 1 Điểm Hành Động khi dùng phép cùng hệ với bề mặt đang đứng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Torturer",
+    "trans_100": "Kẻ Tra Tấn",
+    "trans_50": "Torturer",
+    "category": "Talents",
+    "context_description": "Thiên phú giúp một số hiệu ứng gây hại theo lượt (Bốc Cháy, Trúng Độc, Chảy Máu, Lửa Tử Linh...) xuyên thẳng qua giáp và kéo dài thêm 1 lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Savage Sortilege",
+    "trans_100": "Ma Thuật Cuồng Bạo",
+    "trans_50": "Savage Sortilege",
+    "category": "Talents",
+    "context_description": "Thiên phú cho phép toàn bộ phép thuật có thể đánh Chí Mạng theo Tỷ Lệ Chí Mạng của nhân vật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Living Armour",
+    "trans_100": "Giáp Sống",
+    "trans_50": "Living Armour",
+    "category": "Talents",
+    "context_description": "Thiên phú chuyển hóa 35% lượng Sinh Lực được hồi thành Giáp Phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Far Out Man",
+    "trans_100": "Vươn Tầm Cực Xa",
+    "trans_50": "Far Out Man",
+    "category": "Talents",
+    "context_description": "Thiên phú tăng thêm 2 mét tầm thi triển cho mọi kỹ năng và cuộn phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Opportunist",
+    "trans_100": "Kẻ Chớp Thời Cơ",
+    "trans_50": "Opportunist",
+    "category": "Talents",
+    "context_description": "Thiên phú cho phép tung Đòn Đánh Cơ Hội khi kẻ địch di chuyển ra khỏi tầm cận chiến.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Morning Person",
+    "trans_100": "Người Dậy Sớm",
+    "trans_50": "Morning Person",
+    "category": "Talents",
+    "context_description": "Thiên phú giúp nhân vật hồi sinh với 100% Sinh Lực đầy đủ thay vì lượng máu thấp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Comeback Kid",
+    "trans_100": "Bật Dậy Phút Chót",
+    "trans_50": "Comeback Kid",
+    "category": "Talents",
+    "context_description": "Thiên phú cứu nhân vật thoát chết một lần mỗi trận với 20% Sinh Lực khi nhận đòn chí tử.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mnemonic",
+    "trans_100": "Trí Nhớ Siêu Phàm",
+    "trans_50": "Mnemonic",
+    "category": "Talents",
+    "context_description": "Thiên phú cộng thẳng +3 điểm Trí Nhớ để tăng Ô Ghi Nhớ kỹ năng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Stench",
+    "trans_100": "Mùi Hôi Thối",
+    "trans_50": "Stench",
+    "category": "Talents",
+    "context_description": "Thiên phú giảm thái độ NPC đi 25 nhưng khiến kẻ địch cận chiến ít muốn áp sát bạn hơn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Leech",
+    "trans_100": "Hút Máu",
+    "trans_50": "Leech",
+    "category": "Talents",
+    "context_description": "Thiên phú hồi Sinh Lực khi đứng trên bề mặt máu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Picture of Health",
+    "trans_100": "Sức Khỏe Dồi Dào",
+    "trans_50": "Picture of Health",
+    "category": "Talents",
+    "context_description": "Thiên phú tăng thêm 3% Sinh Lực tối đa cho mỗi điểm cộng vào Chiến Trận.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "All Skilled Up",
+    "trans_100": "Đa Tài Toàn Diện",
+    "trans_50": "All Skilled Up",
+    "category": "Talents",
+    "context_description": "Thiên phú tặng ngay +1 điểm Kỹ Năng Chiến Đấu và +1 điểm Kỹ Năng Dân Sự.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bigger and Better",
+    "trans_100": "To Hơn, Mạnh Hơn",
+    "trans_50": "Bigger and Better",
+    "category": "Talents",
+    "context_description": "Thiên phú tặng ngay +2 điểm Thuộc Tính tự do.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hothead",
+    "trans_100": "Nóng Máu",
+    "trans_50": "Hothead",
+    "category": "Talents",
+    "context_description": "Thiên phú cộng +10% Tỷ Lệ Chí Mạng và +10% Độ Chính Xác khi đang đầy 100% Sinh Lực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Demon",
+    "trans_100": "Ác Quỷ",
+    "trans_50": "Demon",
+    "category": "Talents",
+    "context_description": "Thiên phú tăng 15% Kháng Lửa và nâng trần Kháng Lửa tối đa, đổi lại giảm 15% Kháng Nước. Không dùng chung với Vua Băng Giá.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ice King",
+    "trans_100": "Vua Băng Giá",
+    "trans_50": "Ice King",
+    "category": "Talents",
+    "context_description": "Thiên phú tăng 15% Kháng Nước và nâng trần Kháng Nước tối đa, đổi lại giảm 15% Kháng Lửa. Không dùng chung với Ác Quỷ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Duck Duck Goose",
+    "trans_100": "Né Đòn Thoăn Thoắt",
+    "trans_50": "Duck Duck Goose",
+    "category": "Talents",
+    "context_description": "Thiên phú giúp di chuyển qua mặt kẻ địch mà không bị dính Đòn Đánh Cơ Hội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Escapist",
+    "trans_100": "Bậc Thầy Tẩu Thoát",
+    "trans_50": "Escapist",
+    "category": "Talents",
+    "context_description": "Thiên phú cho phép rút lui khỏi giao tranh ngay cả khi kẻ địch đang áp sát.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Guerrilla",
+    "trans_100": "Đánh Du Kích",
+    "trans_50": "Guerrilla",
+    "category": "Talents",
+    "context_description": "Thiên phú tăng 40% sát thương đòn đánh khi đang ở trạng thái Lén Lút và giảm chi phí Lén Lút trong chiến đấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pariah",
+    "trans_100": "Kẻ Bị Ruồng Bỏ",
+    "trans_50": "Pariah",
+    "category": "Talents",
+    "context_description": "Thiên phú cũ làm giảm thái độ của người khác nhưng thay đổi mục tiêu ưu tiên của kẻ địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Five-Star Diner",
+    "trans_100": "Thực Khách Năm Sao",
+    "trans_50": "Five-Star Diner",
+    "category": "Talents",
+    "context_description": "Thiên phú nhân đôi toàn bộ tác dụng có lợi từ thức ăn và thuốc uống.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ambidextrous",
+    "trans_100": "Thuận Hai Tay",
+    "trans_50": "Ambidextrous",
+    "category": "Talents",
+    "context_description": "Thiên phú giảm 1 Điểm Hành Động khi dùng lựu đạn và cuộn phép nếu tay phụ đang trống.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Unstable",
+    "trans_100": "Bất Ổn Dễ Nổ",
+    "trans_50": "Unstable",
+    "category": "Talents",
+    "context_description": "Thiên phú khiến nhân vật phát nổ gây sát thương vật lý cực lớn theo Sinh Lực tối đa ngay khi chết.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Walk It Off",
+    "trans_100": "Cắn Răng Vượt Qua",
+    "trans_50": "Walk It Off",
+    "category": "Talents",
+    "context_description": "Thiên phú giảm 1 lượt thời gian tồn tại của mọi trạng thái (cả lợi lẫn hại) tác động lên bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "What A Rush",
+    "trans_100": "Hưng Phấn Tột Độ",
+    "trans_50": "What A Rush",
+    "category": "Talents",
+    "context_description": "Thiên phú cộng thêm +1 Điểm Hành Động hồi phục và tối đa khi Sinh Lực tụt dưới 50%.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Parry Master",
+    "trans_100": "Bậc Thầy Gạt Đòn",
+    "trans_50": "Parry Master",
+    "category": "Talents",
+    "context_description": "Thiên phú cộng +10% Né Tránh khi cầm hai vũ khí cùng lúc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elemental Ranger",
+    "trans_100": "Xạ Thủ Nguyên Tố",
+    "trans_50": "Elemental Ranger",
+    "category": "Talents",
+    "context_description": "Thiên phú giúp mũi tên gây thêm sát thương nguyên tố tương ứng với bề mặt mục tiêu đang đứng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arrow Recovery",
+    "trans_100": "Thu Hồi Mũi Tên",
+    "trans_50": "Arrow Recovery",
+    "category": "Talents",
+    "context_description": "Thiên phú cho 33% cơ hội thu hồi lại mũi tên đặc biệt sau khi bắn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ingenious",
+    "trans_100": "Nhạy Bén Bẩm Sinh",
+    "trans_50": "Ingenious",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Loài Người: cộng +5% Tỷ Lệ Chí Mạng và +10% Hệ Số Chí Mạng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Thrifty",
+    "trans_100": "Khéo Mặc Cả",
+    "trans_50": "Thrifty",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Loài Người: cộng sẵn +1 điểm Mặc Cả.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ancestral Knowledge",
+    "trans_100": "Tri Thức Tổ Tiên",
+    "trans_50": "Ancestral Knowledge",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Tộc Tiên: cộng sẵn +1 điểm Học Thức.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Corpse Eater",
+    "trans_100": "Kẻ Ăn Xác",
+    "trans_50": "Corpse Eater",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Tộc Tiên: ăn bộ phận cơ thể người chết để hấp thụ ký ức và đôi khi học được kỹ năng mới.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sturdy",
+    "trans_100": "Cứng Cáp",
+    "trans_50": "Sturdy",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Người Lùn: tăng +10% Sinh Lực tối đa và +5% Né Tránh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dwarven Guile",
+    "trans_100": "Mưu Mẹo Người Lùn",
+    "trans_50": "Dwarven Guile",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Người Lùn: cộng sẵn +1 điểm Lén Lút.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sophisticated",
+    "trans_100": "Tinh Tế Tao Nhã",
+    "trans_50": "Sophisticated",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Người Thằn Lằn: cộng sẵn +10% Kháng Lửa và +10% Kháng Độc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Spellsong",
+    "trans_100": "Khúc Ca Ma Thuật",
+    "trans_50": "Spellsong",
+    "category": "Talents",
+    "context_description": "Thiên phú chủng tộc Người Thằn Lằn: cộng sẵn +1 điểm Thuyết Phục.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Indomitable",
+    "trans_100": "Bất Khuất",
+    "trans_50": "Indomitable",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): miễn nhiễm khống chế cứng trong 1 lượt sau khi vừa bị khống chế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Greedy Vessel",
+    "trans_100": "Vật Chứa Tham Lam",
+    "trans_50": "Greedy Vessel",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): có 20% cơ hội nhận 1 Điểm Nguồn Cội mỗi khi có ai đó thi triển kỹ năng Nguồn Cội trong trận.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Haymaker",
+    "trans_100": "Cú Đấm Trời Giáng",
+    "trans_50": "Haymaker",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): đòn đánh vũ khí không bao giờ trượt, đổi lại không thể đánh chí mạng thông thường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magic Cycles",
+    "trans_100": "Chu Kỳ Ma Thuật",
+    "trans_50": "Magic Cycles",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): luân phiên mỗi lượt tăng +2 Thuật Lửa/Thuật Nước hoặc +2 Thuật Đất/Thuật Khí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sadist",
+    "trans_100": "Kẻ Tàn Bạo",
+    "trans_50": "Sadist",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): đòn cận chiến gây thêm sát thương Lửa, Độc hoặc Vật Lý lên mục tiêu đang Bốc Cháy, Trúng Độc hoặc Chảy Máu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Soulcatcher",
+    "trans_100": "Kẻ Bắt Hồn",
+    "trans_50": "Soulcatcher",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): tự động gọi một Xác Bò chiến đấu tại thi thể đồng minh vừa ngã xuống trong phạm vi 12m.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gladiator",
+    "trans_100": "Đấu Sĩ Đấu Trường",
+    "trans_50": "Gladiator",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): tự động phản công khi bị đánh cận chiến trong lúc đang cầm khiên.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Master Thief",
+    "trans_100": "Siêu Trộm",
+    "trans_50": "Master Thief",
+    "category": "Talents",
+    "context_description": "Thiên phú Thần Thánh (Gói Quà Tặng): tự động Tàng Hình trong lúc móc túi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vitality",
+    "trans_100": "Sinh Lực",
+    "trans_50": "Vitality",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Thanh máu chính của nhân vật; tụt về 0 đồng nghĩa với tử vong.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Physical Armour",
+    "trans_100": "Giáp Vật Lý",
+    "trans_50": "Physical Armour",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Lớp giáp trắng hấp thụ sát thương Vật Lý và chặn mọi hiệu ứng khống chế vật lý.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magic Armour",
+    "trans_100": "Giáp Phép",
+    "trans_50": "Magic Armour",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Lớp giáp xanh hấp thụ sát thương nguyên tố/phép thuật và chặn mọi hiệu ứng khống chế phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Action Points",
+    "trans_100": "Điểm Hành Động",
+    "trans_50": "Action Points",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Tài nguyên tiêu hao để di chuyển, tấn công và thi triển kỹ năng trong mỗi lượt chiến đấu (viết tắt AP).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Points",
+    "trans_100": "Điểm Nguồn Cội",
+    "trans_50": "Source Points",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Tài nguyên đặc biệt (tối đa 3 điểm) dùng để thi triển các kỹ năng Nguồn Cội uy lực cao (viết tắt SP).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Initiative",
+    "trans_100": "Ưu Tiên Lượt",
+    "trans_50": "Initiative",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Chỉ số quyết định thứ tự hành động của các nhân vật trong vòng chiến đấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Critical Chance",
+    "trans_100": "Tỷ Lệ Chí Mạng",
+    "trans_50": "Critical Chance",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Xác suất tung ra đòn đánh chí mạng gây sát thương vượt trội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Critical Multiplier",
+    "trans_100": "Hệ Số Chí Mạng",
+    "trans_50": "Critical Multiplier",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Phần trăm nhân sát thương khi đòn đánh nổ chí mạng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Accuracy",
+    "trans_100": "Độ Chính Xác",
+    "trans_50": "Accuracy",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Tỷ lệ đánh trúng mục tiêu của các đòn tấn công vũ khí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dodging",
+    "trans_100": "Né Tránh",
+    "trans_50": "Dodging",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Khả năng né hoàn toàn đòn đánh vũ khí từ kẻ địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Attack of Opportunity",
+    "trans_100": "Đòn Đánh Cơ Hội",
+    "trans_50": "Attack of Opportunity",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Đòn cận chiến miễn phí tung ra khi kẻ địch chạy ngang qua hoặc rời khỏi tầm đánh của bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "High Ground",
+    "trans_100": "Địa Thế Cao",
+    "trans_50": "High Ground",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Lợi thế chiến thuật khi đứng cao hơn mục tiêu, tăng tầm bắn và sát thương tầm xa/phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Backstab",
+    "trans_100": "Đâm Lén",
+    "trans_50": "Backstab",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Đòn dùng dao găm đánh từ sau lưng mục tiêu, luôn chắc chắn nổ Chí Mạng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Physical Damage",
+    "trans_100": "Sát Thương Vật Lý",
+    "trans_50": "Physical Damage",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Sát thương phá Giáp Vật Lý rồi trừ vào Sinh Lực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magic Damage",
+    "trans_100": "Sát Thương Phép",
+    "trans_50": "Magic Damage",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Sát thương nguyên tố phá Giáp Phép rồi trừ vào Sinh Lực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Piercing Damage",
+    "trans_100": "Sát Thương Xuyên Giáp",
+    "trans_50": "Piercing Damage",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Sát thương bỏ qua hoàn toàn cả Giáp Vật Lý lẫn Giáp Phép, đánh thẳng vào Sinh Lực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Memory Slots",
+    "trans_100": "Ô Ghi Nhớ",
+    "trans_50": "Memory Slots",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Số khe trống để gắn kỹ năng vào thanh hành động chiến đấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cooldown",
+    "trans_100": "Hồi Chiêu",
+    "trans_50": "Cooldown",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Số lượt phải chờ trước khi có thể dùng lại một kỹ năng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Attitude",
+    "trans_100": "Thái Độ",
+    "trans_50": "Thái Độ",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Chỉ số thiện cảm của NPC đối với nhân vật, ảnh hưởng đến giá mua bán và đối thoại.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Carry Capacity",
+    "trans_100": "Sức Mang Vác",
+    "trans_50": "Sức Mang Vác",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Tổng trọng lượng hành trang nhân vật có thể mang theo mà không bị quá tải.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Waypoint",
+    "trans_100": "Điểm Dịch Chuyển",
+    "trans_50": "Waypoint",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Tượng đá dịch chuyển nhanh cho phép di chuyển tức thì giữa các khu vực đã mở khóa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magic Mirror",
+    "trans_100": "Gương Ma Thuật",
+    "trans_50": "Magic Mirror",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Chiếc gương đặt trên tàu Quý Cô Báo Thù (và Đấu Trường Pháo Đài Hoan Lạc nếu bật Gói Quà Tặng) cho phép tẩy điểm và chỉnh lại ngoại hình miễn phí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Incarnate",
+    "trans_100": "Hiện Thân",
+    "trans_50": "Incarnate",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Sinh vật triệu hồi cốt lõi của hệ Triệu Hồi, biến đổi nguyên tố theo bề mặt nơi triệu hồi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Incarnate Champion",
+    "trans_100": "Hiện Thân Tinh Anh",
+    "trans_50": "Incarnate Champion",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Hình thái khổng lồ cường hóa của Hiện Thân khi chỉ số Triệu Hồi đạt mốc 10.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elemental Totem",
+    "trans_100": "Vật Tổ Nguyên Tố",
+    "trans_50": "Elemental Totem",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Trụ triệu hồi nhỏ bắn tia sát thương tự động mỗi lượt theo bề mặt được tạo ra.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Surface",
+    "trans_100": "Bề Mặt",
+    "trans_50": "Bề Mặt",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Lớp nguyên tố phủ trên mặt đất (Lửa, Nước, Máu, Dầu, Độc, Băng...) tương tác chặt chẽ với nhau trong giao tranh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Cloud",
+    "trans_100": "Đám Mây",
+    "trans_50": "Đám Mây",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Lớp hơi hoặc khí lơ lửng trên không (Khói, Hơi Nước, Tĩnh Điện, Độc, Sương Tử Thần) che tầm nhìn và gây hiệu ứng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rune",
+    "trans_100": "Đá Cổ Ngữ",
+    "trans_50": "Rune",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Viên đá khắc cổ ngữ khảm vào lỗ trống trên vũ khí, giáp hoặc trang sức để tăng chỉ số.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rune Frame",
+    "trans_100": "Khung Đá Cổ Ngữ",
+    "trans_50": "Rune Frame",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Khung chế tác nâng cấp Đá Cổ Ngữ thêm chỉ số Thuộc Tính phụ trợ (Khung Sức Mạnh hoặc Khung Huyền Bí).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Line of Sight",
+    "trans_100": "Tầm Nhìn Thẳng",
+    "trans_50": "Tầm Nhìn Thẳng",
+    "category": "Combat Mechanics & UI",
+    "context_description": "Đường ngắm không bị vật cản hoặc mây khói che khuất khi dùng kỹ năng tầm xa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Spirit Vision",
+    "trans_100": "Nhãn Quang Linh Hồn",
+    "trans_50": "Spirit Vision",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội cốt truyện cho phép nhìn thấy và đối thoại với các linh hồn người chết quanh khu vực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Vampirism",
+    "trans_100": "Hấp Huyết Nguồn Cội",
+    "trans_50": "Source Vampirism",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội rút Điểm Nguồn Cội từ xác chết, linh hồn hoặc kẻ địch đã vỡ Giáp Phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bless",
+    "trans_100": "Ban Phước",
+    "trans_50": "Bless",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội ban phước cho nhân vật hoặc biến bề mặt thường/nguyền rủa thành bề mặt Thánh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Curse",
+    "trans_100": "Nguyền Rủa",
+    "trans_50": "Curse",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội giáng lời nguyền lên mục tiêu hoặc biến bề mặt thường thành bề mặt Nguyền (như Lửa Tử Linh).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dome of Protection",
+    "trans_100": "Vòm Bảo Vệ",
+    "trans_50": "Dome of Protection",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Nhân Vật Tự Tạo: tạo vùng bảo vệ hồi cả Giáp Vật Lý, Giáp Phép và tăng kháng nguyên tố.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Flesh Sacrifice",
+    "trans_100": "Hiến Tế Máu Thịt",
+    "trans_50": "Flesh Sacrifice",
+    "category": "Skills",
+    "context_description": "Kỹ năng chủng tộc Tộc Tiên: giảm Thể Chất tạm thời để nhận ngay +1 Điểm Hành Động, +10% sát thương và tạo vũng máu dưới chân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Play Dead",
+    "trans_100": "Giả Chết",
+    "trans_50": "Play Dead",
+    "category": "Skills",
+    "context_description": "Kỹ năng chủng tộc Xác Sống: nằm bất động đánh lừa kẻ địch khiến chúng bỏ qua mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dragon's Blaze",
+    "trans_100": "Hơi Thở Rồng Lửa",
+    "trans_50": "Dragon's Blaze",
+    "category": "Skills",
+    "context_description": "Kỹ năng chủng tộc Người Thằn Lằn: phun luồng lửa hình nón gây sát thương Lửa và để lại bề mặt lửa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Encourage",
+    "trans_100": "Khích Lệ",
+    "trans_50": "Encourage",
+    "category": "Skills",
+    "context_description": "Kỹ năng chủng tộc Loài Người: cổ vũ đồng minh xung quanh tăng Sức Mạnh, Khéo Léo, Trí Tuệ và Thể Chất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Petrifying Touch",
+    "trans_100": "Cú Chạm Hóa Đá",
+    "trans_50": "Petrifying Touch",
+    "category": "Skills",
+    "context_description": "Kỹ năng chủng tộc Người Lùn: gây sát thương Đất và biến mục tiêu cận chiến thành đá.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Time Warp",
+    "trans_100": "Bẻ Cong Thời Gian",
+    "trans_50": "Time Warp",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Fane: ban thêm ngay một lượt hành động trọn vẹn tiếp theo cho mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Demonic Stare",
+    "trans_100": "Ánh Nhìn Ác Quỷ",
+    "trans_50": "Demonic Stare",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Hoàng Tử Đỏ: hút Giáp Phép của kẻ địch chuyển sang cho bản thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Maddening Song",
+    "trans_100": "Khúc Ca Điên Loạn",
+    "trans_50": "Maddening Song",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Lohse: khiến kẻ địch trong vùng ảnh hưởng phát điên tấn công bừa bãi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Break the Shackles",
+    "trans_100": "Phá Xiềng Xích",
+    "trans_50": "Break the Shackles",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Sebille: hóa giải hàng loạt hiệu ứng bất lợi trên bản thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Summon Soul Wolf",
+    "trans_100": "Triệu Hồi Sói Linh Hồn",
+    "trans_50": "Summon Soul Wolf",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Ifan ben-Mezd: gọi chú sói linh hồn trung thành cùng tham chiến.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blinding Squall",
+    "trans_100": "Cơn Lốc Gây Mù",
+    "trans_50": "Blinding Squall",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội riêng của Quái Thú: tạo bão gió xung quanh gây sát thương Khí và làm mù kẻ địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Battering Ram",
+    "trans_100": "Húc Vỡ Trận",
+    "trans_50": "Battering Ram",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: lao thẳng tới trước gây sát thương vật lý và Đánh Ngã mọi kẻ địch cản đường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Battle Stomp",
+    "trans_100": "Dậm Chấn Động",
+    "trans_50": "Battle Stomp",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: dậm mạnh tạo sóng chấn động hình nón, Đánh Ngã địch và quét sạch bề mặt nguy hiểm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Crippling Blow",
+    "trans_100": "Đòn Đánh Tàn Phế",
+    "trans_50": "Crippling Blow",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: chém mạnh gây sát thương vật lý cao và trạng thái Tàn Phế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Whirlwind",
+    "trans_100": "Lốc Xoáy Kiếm",
+    "trans_50": "Whirlwind",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: xoay tròn vung vũ khí gây sát thương vật lý lên toàn bộ kẻ địch xung quanh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Phoenix Dive",
+    "trans_100": "Cú Nhảy Phượng Hoàng",
+    "trans_50": "Phoenix Dive",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: nhảy vọt tới vị trí chỉ định và tạo vòng lửa khi tiếp đất.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blitz Attack",
+    "trans_100": "Chớp Nhoáng Liên Kích",
+    "trans_50": "Blitz Attack",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: lướt chớp nhoáng chém liên tiếp tối đa hai kẻ địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Onslaught",
+    "trans_100": "Cuồng Công Năm Nhát",
+    "trans_50": "Onslaught",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Chiến Trận: xả 5 đòn vũ khí liên tiếp vào một mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Enrage",
+    "trans_100": "Kích Cuồng Nộ",
+    "trans_50": "Enrage",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: giúp mọi đòn vũ khí chắc chắn Chí Mạng nhưng tạm thời Câm Lặng không dùng được phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Guardian Angel",
+    "trans_100": "Thiên Thần Hộ Mệnh",
+    "trans_50": "Guardian Angel",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: gánh thay 50% sát thương cho các đồng minh đứng cạnh bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Overpower",
+    "trans_100": "Áp Đảo Nghiền Nát",
+    "trans_50": "Overpower",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Chiến Trận: phá hủy hoàn toàn Giáp Vật Lý của địch nếu giáp bạn cao hơn và Đánh Ngã chúng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Deflective Barrier",
+    "trans_100": "Khiên Phản Đòn",
+    "trans_50": "Deflective Barrier",
+    "category": "Skills",
+    "context_description": "Kỹ năng Chiến Trận: tăng Giáp Vật Lý và bật ngược đạn phép tầm xa về phía kẻ bắn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Adrenaline",
+    "trans_100": "Bùng Nổ Adrenaline",
+    "trans_50": "Adrenaline",
+    "category": "Skills",
+    "context_description": "Kỹ năng Đạo Chích: nhận ngay +2 Điểm Hành Động trong lượt này nhưng giảm 2 Điểm Hành Động ở lượt kế tiếp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Backlash",
+    "trans_100": "Lướt Sau Lưng",
+    "trans_50": "Backlash",
+    "category": "Skills",
+    "context_description": "Kỹ năng Đạo Chích: nhảy tức thì ra sau lưng kẻ địch và tung cú Đâm Lén chí mạng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cloak and Dagger",
+    "trans_100": "Áo Choàng Và Dao Găm",
+    "trans_50": "Cloak and Dagger",
+    "category": "Skills",
+    "context_description": "Kỹ năng Đạo Chích: dịch chuyển êm ru tới vị trí chỉ định mà không làm mất trạng thái Lén Lút hay Tàng Hình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rupture Tendons",
+    "trans_100": "Cắt Đứt Gân",
+    "trans_50": "Rupture Tendons",
+    "category": "Skills",
+    "context_description": "Kỹ năng Đạo Chích: cứa gân khiến kẻ địch chịu sát thương Xuyên Giáp liên tục mỗi khi chúng di chuyển.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chloroform",
+    "trans_100": "Thuốc Mê",
+    "trans_50": "Chloroform",
+    "category": "Skills",
+    "context_description": "Kỹ năng Đạo Chích: ném chai thuốc mê phá Giáp Phép và ru mục tiêu Ngủ Say.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sawtooth Knife",
+    "trans_100": "Dao Răng Cưa",
+    "trans_50": "Sawtooth Knife",
+    "category": "Skills",
+    "context_description": "Kỹ năng Đạo Chích: chém gây sát thương Xuyên Giáp trực tiếp và trạng thái Chảy Máu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mortal Blow",
+    "trans_100": "Nhát Chém Chí Tử",
+    "trans_50": "Mortal Blow",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Đạo Chích: cú kết liễu cực mạnh, tăng gấp đôi sát thương khi đánh từ Lén Lút hoặc Tàng Hình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fan of Knives",
+    "trans_100": "Mưa Phi Dao",
+    "trans_50": "Fan of Knives",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Đạo Chích: phóng dao găm đồng loạt tới mọi kẻ địch xung quanh, có thể Đâm Lén.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "First Aid",
+    "trans_100": "Sơ Cứu",
+    "trans_50": "First Aid",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: hồi Sinh Lực, ban trạng thái Sảng Khoái và giải nhiều hiệu ứng như Đánh Ngã, Tàn Phế, Chảy Máu, Nhiễm Bệnh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tactical Retreat",
+    "trans_100": "Rút Lui Chiến Thuật",
+    "trans_50": "Tactical Retreat",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: nhảy nhanh đến vị trí an toàn và nhận ngay trạng thái Tăng Tốc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ricochet",
+    "trans_100": "Tên Nảy Liên Hoàn",
+    "trans_50": "Ricochet",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: bắn mũi tên nảy qua tối đa ba kẻ địch gần nhau.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pin Down",
+    "trans_100": "Bắn Ghim Chân",
+    "trans_50": "Pin Down",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: bắn mũi tên mạnh gây sát thương cao và làm mục tiêu Tàn Phế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ballistic Shot",
+    "trans_100": "Phát Bắn Tầm Xa",
+    "trans_50": "Ballistic Shot",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: bắn càng xa sát thương càng tăng mạnh theo khoảng cách tới mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Marksman's Fang",
+    "trans_100": "Nanh Xạ Thủ",
+    "trans_50": "Marksman's Fang",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: bắn mũi tên Xuyên Giáp xuyên thẳng qua mọi kẻ địch đứng trên cùng đường thẳng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sky Shot",
+    "trans_100": "Bắn Từ Trên Không",
+    "trans_50": "Sky Shot",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: bay lên không bắn xuống để luôn hưởng thưởng Địa Thế Cao.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arrow Storm",
+    "trans_100": "Bão Mũi Tên",
+    "trans_50": "Arrow Storm",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thợ Săn: trút mưa hàng loạt mũi tên hủy diệt xuống vùng rộng lớn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elemental Arrowheads",
+    "trans_100": "Mũi Tên Nguyên Tố",
+    "trans_50": "Elemental Arrowheads",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thợ Săn: tẩm nguyên tố từ bề mặt lên mũi tên để tăng sát thương tương ứng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Haste",
+    "trans_100": "Tăng Tốc",
+    "trans_50": "Haste",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: cộng tốc độ di chuyển và +1 Điểm Hành Động hồi phục mỗi lượt, đồng thời giải Làm Chậm và Tàn Phế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Peace of Mind",
+    "trans_100": "Tâm Trí Thanh Tịnh",
+    "trans_50": "Peace of Mind",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: tăng mạnh Nhạy Bén cùng các thuộc tính chiến đấu và hóa giải Mù, Hoảng Loạn, Mê Hoặc, Điên Loạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fireball",
+    "trans_100": "Cầu Lửa",
+    "trans_50": "Fireball",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: phóng cầu lửa nổ tung gây sát thương Lửa diện rộng và đốt cháy bề mặt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ignition",
+    "trans_100": "Châm Lửa",
+    "trans_50": "Ignition",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: kích cháy mọi kẻ địch và bề mặt dễ cháy xung quanh bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Searing Daggers",
+    "trans_100": "Dao Găm Rực Cháy",
+    "trans_50": "Searing Daggers",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: phóng 3 lưỡi dao lửa vào một hoặc nhiều mục tiêu tùy chọn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Spontaneous Combustion",
+    "trans_100": "Tự Bốc Cháy",
+    "trans_50": "Spontaneous Combustion",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: kích nổ toàn bộ sát thương còn lại của trạng thái Bốc Cháy hoặc Lửa Tử Linh trên mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Laser Ray",
+    "trans_100": "Tia Lửa Nóng Chảy",
+    "trans_50": "Laser Ray",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Lửa: bắn chùm tia nhiệt thiêu đốt cả một đường thẳng và để lại mây lửa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Meteor Shower",
+    "trans_100": "Mưa Thiên Thạch",
+    "trans_50": "Meteor Shower",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Lửa: triệu hồi 25 quả thiên thạch rực lửa dội xuống vùng chiến trường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Master of Sparks",
+    "trans_100": "Bậc Thầy Tia Lửa",
+    "trans_50": "Master of Sparks",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội lai Thuật Lửa + Chiến Trận: giúp mọi đòn cận chiến của nhóm bắn ra tia lửa nảy sang kẻ địch gần đó.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Corpse Explosion",
+    "trans_100": "Nổ Xác",
+    "trans_50": "Corpse Explosion",
+    "category": "Skills",
+    "context_description": "Kỹ năng lai Thuật Lửa + Thuật Tử Linh: kích nổ một thi thể gây sát thương Vật Lý cực lớn xung quanh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Restoration",
+    "trans_100": "Hồi Phục Sinh Lực",
+    "trans_50": "Restoration",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Nước: hồi Sinh Lực liên tục theo lượt và chữa Độc, Chảy Máu, Bốc Cháy.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Armour of Frost",
+    "trans_100": "Giáp Băng Giá",
+    "trans_50": "Armour of Frost",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Nước: hồi lượng lớn Giáp Phép và giải Bốc Cháy, Trúng Độc, Choáng, Đóng Băng, Ngạt Thở, Hóa Đá.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rain",
+    "trans_100": "Gọi Mưa",
+    "trans_50": "Rain",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Nước: tạo mưa dập tắt lửa thường, làm Ướt Sũng nhân vật và tạo vũng nước rộng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hail Strike",
+    "trans_100": "Mưa Đá Băng",
+    "trans_50": "Hail Strike",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Nước: thả 3 tảng băng lớn gây sát thương Nước và Lạnh Cóng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Winter Blast",
+    "trans_100": "Luồng Gió Đông",
+    "trans_50": "Winter Blast",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Nước: thổi nổ băng giá diện rộng gây Lạnh Cóng mà không gây hại cho đồng minh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cryogenic Stasis",
+    "trans_100": "Đóng Băng Bảo Toàn",
+    "trans_50": "Cryogenic Stasis",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Nước: đóng băng đồng minh thành khối băng bất khả xâm phạm để hồi máu và tránh sát thương.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hail Storm",
+    "trans_100": "Bão Mưa Đá",
+    "trans_50": "Hail Storm",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Nước: giáng cơn bão băng lớn đóng băng cả khu vực chiến trường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blood Rain",
+    "trans_100": "Mưa Máu",
+    "trans_50": "Blood Rain",
+    "category": "Skills",
+    "context_description": "Kỹ năng lai Thuật Nước + Thuật Tử Linh: đổ mưa máu bao phủ chiến trường và gây Chảy Máu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Teleportation",
+    "trans_100": "Dịch Chuyển Tức Thời",
+    "trans_50": "Teleportation",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Khí trứ danh: nhấc bổng nhân vật hoặc vật thể rồi thả xuống vị trí bất kỳ trong tầm nhìn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nether Swap",
+    "trans_100": "Hoán Đổi Vị Trí",
+    "trans_50": "Nether Swap",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Khí: tráo đổi ngay lập tức vị trí giữa hai nhân vật hoặc vật thể.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Uncanny Evasion",
+    "trans_100": "Né Tránh Siêu Phàm",
+    "trans_50": "Uncanny Evasion",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Khí: cộng +90% Né Tránh và tăng tốc độ di chuyển trong 1 lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Favourable Wind",
+    "trans_100": "Thuận Gió",
+    "trans_50": "Favourable Wind",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Khí: tạo hào quang gió tăng tốc độ di chuyển cho đồng minh quanh bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chain Lightning",
+    "trans_100": "Sét Chuyền",
+    "trans_50": "Chain Lightning",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Khí: phóng tia sét nảy liên hoàn qua nhiều kẻ địch, gây Giật Điện hoặc Choáng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tornado",
+    "trans_100": "Lốc Xoáy Thanh Tẩy",
+    "trans_50": "Tornado",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Khí: gọi cơn lốc quét sạch mọi bề mặt nguy hiểm (kể cả Lửa Tử Linh, Dung Nham, Sương Tử Thần) và giải tàng hình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Thunderstorm",
+    "trans_100": "Bão Sấm Sét",
+    "trans_50": "Thunderstorm",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Khí: triệu hồi mây giông giáng sét liên tục suốt nhiều lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Closed Circuit",
+    "trans_100": "Mạch Điện Khép Kín",
+    "trans_50": "Closed Circuit",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Khí: giật điện cực mạnh toàn bộ kẻ địch quanh bạn và tạo mây tĩnh điện.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fortify",
+    "trans_100": "Củng Cố Giáp",
+    "trans_50": "Fortify",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Đất: hồi lượng lớn Giáp Vật Lý, chống dịch chuyển cưỡng bức và giải Trúng Độc, Chảy Máu, Bốc Cháy, Axit, Thối Rữa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fossil Strike",
+    "trans_100": "Thiên Thạch Dầu",
+    "trans_50": "Fossil Strike",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Đất: ném tảng đá nổ tạo vũng Dầu lớn làm chậm kẻ địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Impalement",
+    "trans_100": "Gai Đất Đâm Lên",
+    "trans_50": "Impalement",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Đất: triệu hồi gai đá đâm từ mặt đất gây sát thương Đất, tạo Dầu và làm Tàn Phế.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Earthquake",
+    "trans_100": "Động Đất",
+    "trans_50": "Earthquake",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Đất: rung chuyển cả khu vực rộng lớn, Đánh Ngã kẻ địch và tạo nhiều vũng dầu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Worm Tremor",
+    "trans_100": "Rễ Rừng Trói Buộc",
+    "trans_50": "Worm Tremor",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Đất: gọi rễ gai từ lòng đất gây sát thương và trạng thái Bị Trói Chặt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mend Metal",
+    "trans_100": "Hàn Gắn Giáp Thép",
+    "trans_50": "Mend Metal",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Đất: tạo hào quang hồi dần Giáp Vật Lý cho đồng minh đứng cạnh bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pyroclastic Eruption",
+    "trans_100": "Phun Trào Nham Thạch",
+    "trans_50": "Pyroclastic Eruption",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Đất: bắn hàng loạt tảng đá dầu cực mạnh xuống từng kẻ địch trong tầm, nổ chồng sát thương.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mosquito Swarm",
+    "trans_100": "Đàn Muỗi Hút Máu",
+    "trans_50": "Mosquito Swarm",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: thả đàn muỗi gây sát thương Vật Lý, Chảy Máu và hồi máu cho người thi triển.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Decaying Touch",
+    "trans_100": "Cú Chạm Thối Rữa",
+    "trans_50": "Decaying Touch",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: gây sát thương Vật Lý cận chiến và gán trạng thái Thối Rữa khiến phép hồi máu phản tác dụng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bone Cage",
+    "trans_100": "Lồng Xương Bảo Vệ",
+    "trans_50": "Bone Cage",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: tăng cực mạnh Giáp Vật Lý dựa theo số lượng thi thể nằm xung quanh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shackles of Pain",
+    "trans_100": "Xiềng Xích Đau Đớn",
+    "trans_50": "Shackles of Pain",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: trói buộc kẻ địch khiến chúng gánh chịu toàn bộ sát thương bạn nhận vào.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Living on the Edge",
+    "trans_100": "Sống Trên Bờ Vực",
+    "trans_50": "Living on the Edge",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: ngăn Sinh Lực của mục tiêu tụt xuống dưới 1 trong 2 lượt, không thể bị giết bằng sát thương thường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Death Wish",
+    "trans_100": "Khao Khát Cái Chết",
+    "trans_50": "Death Wish",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: tăng phần trăm sát thương tỷ lệ thuận với phần trăm Sinh Lực đã mất của mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Raise Bone Widow",
+    "trans_100": "Gọi Nhện Xương",
+    "trans_50": "Raise Bone Widow",
+    "category": "Skills",
+    "context_description": "Kỹ năng Thuật Tử Linh: triệu hồi con nhện xương khổng lồ đánh vật lý cực khỏe, biết ăn xác hồi máu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Grasp of the Starved",
+    "trans_100": "Bàn Tay Kẻ Chết Đói",
+    "trans_50": "Grasp of the Starved",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Tử Linh: hàng loạt cánh tay xác chết trồi lên từ vũng máu gây sát thương Vật Lý khủng khiếp.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blood Storm",
+    "trans_100": "Bão Máu",
+    "trans_50": "Blood Storm",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội lai Thuật Tử Linh + Thuật Nước: trút bão máu liên tục gây sát thương Vật Lý, Nhiễm Bệnh và Thối Rữa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Black Shroud",
+    "trans_100": "Màn Sương Hắc Ám",
+    "trans_50": "Black Shroud",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Thuật Tử Linh: phủ mây mù nguyền rủa gây Mù và Ngạt Thở.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chicken Claw",
+    "trans_100": "Vuốt Hóa Gà",
+    "trans_50": "Chicken Claw",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: biến kẻ địch vỡ Giáp Vật Lý thành con gà hoảng loạn chạy tán loạn trong 2 lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tentacle Lash",
+    "trans_100": "Quất Xúc Tu",
+    "trans_50": "Tentacle Lash",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: vung cánh tay xúc tu khổng lồ đánh vật lý tầm trung và gây Teo Cơ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chameleon Cloak",
+    "trans_100": "Áo Choàng Tắc Kè",
+    "trans_50": "Chameleon Cloak",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: giúp bản thân Tàng Hình trong 2 lượt để né đòn và chọn vị trí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bull Horns",
+    "trans_100": "Sừng Bò Tót",
+    "trans_50": "Bull Horns",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: mọc sừng bò tăng Trả Đũa và mở khóa đòn húc Bull Rush xuyên qua đội hình địch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Spread Your Wings",
+    "trans_100": "Tung Cánh Bay",
+    "trans_50": "Spread Your Wings",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: mọc đôi cánh miễn nhiễm hiệu ứng bề mặt và cho phép bay qua chướng ngại vật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Medusa Head",
+    "trans_100": "Đầu Quỷ Medusa",
+    "trans_50": "Medusa Head",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: mọc đầu rắn tạo hào quang tự động Hóa Đá mọi kẻ địch mất Giáp Phép đứng gần.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Skin Graft",
+    "trans_100": "Thay Da Đổi Thịt",
+    "trans_50": "Skin Graft",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Biến Hình: đặt lại toàn bộ thời gian hồi chiêu của mọi kỹ năng và giải nhiều hiệu ứng bất lợi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Apotheosis",
+    "trans_100": "Hóa Thần",
+    "trans_50": "Apotheosis",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội đỉnh cao hệ Biến Hình: giảm chi phí Điểm Nguồn Cội của mọi kỹ năng về 0 và tăng mạnh Thuộc Tính.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Forced Exchange",
+    "trans_100": "Hoán Đổi Sinh Mệnh",
+    "trans_50": "Forced Exchange",
+    "category": "Skills",
+    "context_description": "Kỹ năng Nguồn Cội hệ Biến Hình: tráo đổi tỷ lệ phần trăm Sinh Lực hiện tại giữa bạn và mục tiêu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Terrain Transmutation",
+    "trans_100": "Chuyển Đổi Địa Hình",
+    "trans_50": "Terrain Transmutation",
+    "category": "Skills",
+    "context_description": "Kỹ năng Biến Hình: hoán đổi toàn bộ bề mặt và đám mây (kể cả Dung Nham, Sương Tử Thần) giữa hai khu vực.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Conjure Incarnate",
+    "trans_100": "Triệu Hồi Hiện Thân",
+    "trans_50": "Conjure Incarnate",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi cốt lõi: gọi Hiện Thân mang thuộc tính bề mặt nơi triệu hồi; đạt Triệu Hồi 10 sẽ tiến hóa thành Hiện Thân Tinh Anh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Power Infusion",
+    "trans_100": "Truyền Lực Công Phá",
+    "trans_50": "Power Infusion",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi: tăng sát thương, Giáp Vật Lý và mở khóa kỹ năng Chiến Trận cho Hiện Thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Farsight Infusion",
+    "trans_100": "Truyền Lực Tầm Xa",
+    "trans_50": "Farsight Infusion",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi: tăng Giáp Phép và mở khóa đòn đánh tầm xa cho Hiện Thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shadow Infusion",
+    "trans_100": "Truyền Lực Bóng Tối",
+    "trans_50": "Shadow Infusion",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi: tăng tốc độ di chuyển và mở khóa Áo Choàng Tắc Kè, Quất Độc/Đâm Lén cho Hiện Thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Warp Infusion",
+    "trans_100": "Truyền Lực Không Gian",
+    "trans_50": "Warp Infusion",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi: cộng Né Tránh và mở khóa Dịch Chuyển Tức Thời, Hoán Đổi Vị Trí cho Hiện Thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Soul Mate",
+    "trans_100": "Liên Kết Linh Hồn",
+    "trans_50": "Soul Mate",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi: giải khống chế và nối linh hồn với mục tiêu; mọi hồi máu và hồi giáp bạn nhận cũng truyền sang họ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dominate Mind",
+    "trans_100": "Khống Chế Tâm Trí",
+    "trans_50": "Dominate Mind",
+    "category": "Skills",
+    "context_description": "Kỹ năng Triệu Hồi: làm kẻ địch vỡ Giáp Phép bị Mê Hoặc chiến đấu về phe bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Summon Inner Demon",
+    "trans_100": "Gọi Ác Quỷ Nội Tâm",
+    "trans_50": "Summon Inner Demon",
+    "category": "Skills",
+    "context_description": "Kỹ năng đặc biệt phần thưởng của Jahan: tăng mạnh Trí Tuệ, Giáp Phép và mở khóa đòn công kích tâm trí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Knocked Down",
+    "trans_100": "Bị Đánh Ngã",
+    "trans_50": "Knocked Down",
+    "category": "Statuses",
+    "context_description": "Trạng thái khống chế vật lý khiến mục tiêu ngã sõng soài và mất lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Atrophy",
+    "trans_100": "Teo Cơ",
+    "trans_50": "Atrophy",
+    "category": "Statuses",
+    "context_description": "Trạng thái vật lý ngăn mục tiêu dùng đòn đánh và kỹ năng vũ khí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Crippled",
+    "trans_100": "Tàn Phế",
+    "trans_50": "Crippled",
+    "category": "Statuses",
+    "context_description": "Trạng thái vật lý ngăn di chuyển bình thường và giảm Né Tránh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bleeding",
+    "trans_100": "Chảy Máu",
+    "trans_50": "Bleeding",
+    "category": "Statuses",
+    "context_description": "Trạng thái gây sát thương Xuyên Giáp mỗi lượt và để lại vũng máu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Decaying",
+    "trans_100": "Thối Rữa",
+    "trans_50": "Decaying",
+    "category": "Statuses",
+    "context_description": "Trạng thái đảo ngược hồi máu: mọi phép và thuốc hồi Sinh Lực sẽ chuyển thành sát thương Vật Lý.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Diseased",
+    "trans_100": "Nhiễm Bệnh",
+    "trans_50": "Diseased",
+    "category": "Statuses",
+    "context_description": "Trạng thái giảm Thể Chất và giảm tổng sát thương gây ra.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Burning",
+    "trans_100": "Bốc Cháy",
+    "trans_50": "Burning",
+    "category": "Statuses",
+    "context_description": "Trạng thái gây sát thương Lửa mỗi lượt, giảm Kháng Lửa và tăng Kháng Nước.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Necrofire",
+    "trans_100": "Lửa Tử Linh",
+    "trans_50": "Necrofire",
+    "category": "Statuses",
+    "context_description": "Trạng thái và bề mặt lửa bị nguyền rủa gây sát thương Lửa nặng, không thể dập bằng nước thường mà phải dùng Ban Phước.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chilled",
+    "trans_100": "Lạnh Cóng",
+    "trans_50": "Chilled",
+    "category": "Statuses",
+    "context_description": "Trạng thái giảm tốc độ di chuyển và Kháng Nước; cộng dồn thêm một lần lạnh hoặc Ướt Sũng sẽ hóa Đóng Băng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Frozen",
+    "trans_100": "Đóng Băng",
+    "trans_50": "Frozen",
+    "category": "Statuses",
+    "context_description": "Trạng thái khống chế phép biến mục tiêu thành khối băng, mất hoàn toàn lượt đi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Wet",
+    "trans_100": "Ướt Sũng",
+    "trans_50": "Wet",
+    "category": "Statuses",
+    "context_description": "Trạng thái giảm Kháng Khí và Kháng Nước, tăng Kháng Lửa; rất dễ bị Choáng hoặc Đóng Băng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Warm",
+    "trans_100": "Ấm Nóng",
+    "trans_50": "Warm",
+    "category": "Statuses",
+    "context_description": "Trạng thái tăng Kháng Nước và giảm Kháng Lửa; dính thêm nhiệt sẽ hóa Bốc Cháy.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shocked",
+    "trans_100": "Giật Điện",
+    "trans_50": "Shocked",
+    "category": "Statuses",
+    "context_description": "Trạng thái giảm Điểm Hành Động và Né Tránh; cộng dồn thêm điện hoặc Ướt Sũng sẽ hóa Bị Choáng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Stunned",
+    "trans_100": "Bị Choáng",
+    "trans_50": "Stunned",
+    "category": "Statuses",
+    "context_description": "Trạng thái khống chế phép do điện giật tê liệt, mất hoàn toàn lượt đi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Petrified",
+    "trans_100": "Hóa Đá",
+    "trans_50": "Petrified",
+    "category": "Statuses",
+    "context_description": "Trạng thái khống chế phép hóa mục tiêu thành tượng đá, mất lượt nhưng tăng kháng một số nguyên tố.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Slowed",
+    "trans_100": "Làm Chậm",
+    "trans_50": "Slowed",
+    "category": "Statuses",
+    "context_description": "Trạng thái giảm mạnh tốc độ di chuyển và Né Tránh, thường do bước vào Dầu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Poisoned",
+    "trans_100": "Trúng Độc",
+    "trans_50": "Poisoned",
+    "category": "Statuses",
+    "context_description": "Trạng thái gây sát thương Độc mỗi lượt cho sinh vật sống, nhưng lại hồi máu cho Xác Sống.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Acid",
+    "trans_100": "Ăn Mòn Axit",
+    "trans_50": "Acid",
+    "category": "Statuses",
+    "context_description": "Trạng thái ăn mòn làm giảm Giáp Vật Lý liên tục mỗi lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Suffocating",
+    "trans_100": "Ngạt Thở",
+    "trans_50": "Suffocating",
+    "category": "Statuses",
+    "context_description": "Trạng thái ăn mòn Giáp Phép liên tục mỗi lượt do thiếu không khí hoặc mây chân không.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Silenced",
+    "trans_100": "Câm Lặng",
+    "trans_50": "Silenced",
+    "category": "Statuses",
+    "context_description": "Trạng thái ngăn mục tiêu thi triển mọi phép thuật cần niệm chú.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blinded",
+    "trans_100": "Bị Mù",
+    "trans_50": "Blinded",
+    "category": "Statuses",
+    "context_description": "Trạng thái giảm mạnh Độ Chính Xác, thu hẹp tầm kỹ năng và ngăn tung Đòn Đánh Cơ Hội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Terrified",
+    "trans_100": "Hoảng Loạn",
+    "trans_50": "Terrified",
+    "category": "Statuses",
+    "context_description": "Trạng thái khống chế phép khiến mục tiêu bỏ chạy toán loạn mất kiểm soát.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Charmed",
+    "trans_100": "Bị Mê Hoặc",
+    "trans_50": "Charmed",
+    "category": "Statuses",
+    "context_description": "Trạng thái khống chế phép khiến kẻ địch tạm thời quay sang chiến đấu cho phe đối thủ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Taunted",
+    "trans_100": "Bị Khiêu Khích",
+    "trans_50": "Taunted",
+    "category": "Statuses",
+    "context_description": "Trạng thái ép mục tiêu chỉ tập trung tấn công kẻ đã khiêu khích mình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mad",
+    "trans_100": "Điên Loạn",
+    "trans_50": "Mad",
+    "category": "Statuses",
+    "context_description": "Trạng thái khiến mục tiêu mất trí tấn công ngẫu nhiên cả bạn lẫn thù.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sleeping",
+    "trans_100": "Ngủ Say",
+    "trans_50": "Sleeping",
+    "category": "Statuses",
+    "context_description": "Trạng thái mất lượt cho tới khi hết hạn hoặc khi dính sát thương đánh thức.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hasted",
+    "trans_100": "Đang Tăng Tốc",
+    "trans_50": "Hasted",
+    "category": "Statuses",
+    "context_description": "Trạng thái có lợi tăng tốc độ di chuyển và hồi thêm +1 Điểm Hành Động mỗi lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Clear-Minded",
+    "trans_100": "Tỉnh Táo",
+    "trans_50": "Clear-Minded",
+    "category": "Statuses",
+    "context_description": "Trạng thái có lợi từ Tâm Trí Thanh Tịnh, tăng Sức Mạnh, Khéo Léo, Trí Tuệ và Nhạy Bén.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fortified",
+    "trans_100": "Kiên Cố",
+    "trans_50": "Fortified",
+    "category": "Statuses",
+    "context_description": "Trạng thái có lợi tăng Giáp Vật Lý và chống dịch chuyển cưỡng bức.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rested",
+    "trans_100": "Sảng Khoái",
+    "trans_50": "Rested",
+    "category": "Statuses",
+    "context_description": "Trạng thái có lợi sau khi dùng Túi Ngủ hoặc Sơ Cứu, tăng Thuộc Tính và miễn nhiễm vài hiệu ứng nhẹ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Encouraged",
+    "trans_100": "Được Khích Lệ",
+    "trans_50": "Encouraged",
+    "category": "Statuses",
+    "context_description": "Trạng thái có lợi tăng các Thuộc Tính cơ bản cho đồng minh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blessed",
+    "trans_100": "Được Ban Phước",
+    "trans_50": "Blessed",
+    "category": "Statuses",
+    "context_description": "Trạng thái có lợi tăng Độ Chính Xác, Né Tránh và mọi kháng nguyên tố.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed",
+    "trans_100": "Bị Nguyền Rủa",
+    "trans_50": "Cursed",
+    "category": "Statuses",
+    "context_description": "Trạng thái bất lợi giảm Độ Chính Xác, Né Tránh và mọi kháng nguyên tố.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Enraged",
+    "trans_100": "Cuồng Nộ",
+    "trans_50": "Enraged",
+    "category": "Statuses",
+    "context_description": "Trạng thái giúp mọi đòn đánh vũ khí chắc chắn Chí Mạng nhưng bị Câm Lặng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Polymorphed",
+    "trans_100": "Bị Biến Hình",
+    "trans_50": "Polymorphed",
+    "category": "Statuses",
+    "context_description": "Trạng thái bị thay đổi hình dạng (như biến thành gà), mất khả năng dùng kỹ năng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Evading",
+    "trans_100": "Né Đòn",
+    "trans_50": "Evading",
+    "category": "Statuses",
+    "context_description": "Trạng thái tăng vượt trội tỷ lệ Né Tránh đòn đánh vũ khí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Invisible",
+    "trans_100": "Tàng Hình",
+    "trans_50": "Invisible",
+    "category": "Statuses",
+    "context_description": "Trạng thái ẩn thân hoàn toàn khỏi tầm mắt kẻ địch cho đến khi tấn công hoặc hết lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ruptured Tendons",
+    "trans_100": "Đứt Gân",
+    "trans_50": "Ruptured Tendons",
+    "category": "Statuses",
+    "context_description": "Trạng thái gây sát thương Xuyên Giáp nặng mỗi bước mục tiêu di chuyển.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Regenerating",
+    "trans_100": "Hồi Phục",
+    "trans_50": "Regenerating",
+    "category": "Statuses",
+    "context_description": "Trạng thái hồi dần Sinh Lực vào đầu mỗi lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Magic Shell",
+    "trans_100": "Vỏ Giáp Phép",
+    "trans_50": "Magic Shell",
+    "category": "Statuses",
+    "context_description": "Trạng thái cộng thêm Giáp Phép tối đa từ kỹ năng Giáp Băng Giá.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Permafrost",
+    "trans_100": "Băng Vĩnh Cửu",
+    "trans_50": "Permafrost",
+    "category": "Statuses",
+    "context_description": "Trạng thái bất khả xâm phạm kèm hồi máu do kỹ năng Đóng Băng Bảo Toàn tạo ra.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source-Muted",
+    "trans_100": "Nguồn Cội Bị Câm Lặng",
+    "trans_50": "Source-Muted",
+    "category": "Statuses",
+    "context_description": "Trạng thái bị Vòng Khóa Nguồn hoặc phép khóa chặn hoàn toàn việc sử dụng Thuật Nguồn Cội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Marked",
+    "trans_100": "Bị Đánh Dấu",
+    "trans_50": "Marked",
+    "category": "Statuses",
+    "context_description": "Trạng thái mục tiêu bị đánh dấu (như hiệu ứng từ bộ Giáp Kẻ Nuốt Chửng), nhận thêm sát thương và không thể né.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Deflecting",
+    "trans_100": "Phản Đạn",
+    "trans_50": "Deflecting",
+    "category": "Statuses",
+    "context_description": "Trạng thái bật ngược mọi đạn phép tầm xa về phía người bắn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Plague",
+    "trans_100": "Dịch Hạch",
+    "trans_50": "Plague",
+    "category": "Statuses",
+    "context_description": "Trạng thái lây lan nguy hiểm làm suy giảm mạnh Thể Chất và sát thương.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Entangled",
+    "trans_100": "Bị Trói Chặt",
+    "trans_50": "Entangled",
+    "category": "Statuses",
+    "context_description": "Trạng thái bị rễ cây trói cứng tại chỗ không thể di chuyển và nhận sát thương Độc mỗi lượt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Webbed",
+    "trans_100": "Dính Tơ Nhện",
+    "trans_50": "Webbed",
+    "category": "Statuses",
+    "context_description": "Trạng thái bị mạng nhện quấn chặt ngăn di chuyển và giảm Né Tránh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sparking Swings",
+    "trans_100": "Nhát Chém Tia Lửa",
+    "trans_50": "Sparking Swings",
+    "category": "Statuses",
+    "context_description": "Trạng thái khiến mỗi nhát chém cận chiến bắn thêm tia lửa sang kẻ địch xung quanh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Flaming Tongues",
+    "trans_100": "Lưỡi Lửa Bảo Vệ",
+    "trans_50": "Flaming Tongues",
+    "category": "Statuses",
+    "context_description": "Trạng thái tự động phóng lưỡi lửa thiêu đốt kẻ địch tiếp cận gần bạn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Flaming Crescendo",
+    "trans_100": "Lửa Bùng Chậm",
+    "trans_50": "Flaming Crescendo",
+    "category": "Statuses",
+    "context_description": "Trạng thái bom hẹn giờ khiến mục tiêu phát nổ sát thương Lửa cực mạnh khi hết lượt hoặc lúc chết.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Drunk",
+    "trans_100": "Say Rượu",
+    "trans_50": "Drunk",
+    "category": "Statuses",
+    "context_description": "Trạng thái tăng May Mắn nhẹ nhưng giảm Trí Tuệ và Độ Chính Xác sau khi uống rượu bia.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Purged",
+    "trans_100": "Bị Tẩy Sạch",
+    "trans_50": "Purged",
+    "category": "Statuses",
+    "context_description": "Trạng thái mất sạch Nguồn Cội do trúng Gậy Tẩy Nguồn Cội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fire",
+    "trans_100": "Lửa",
+    "trans_50": "Lửa",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt lửa thường gây sát thương Lửa và trạng thái Bốc Cháy. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Holy Fire",
+    "trans_100": "Lửa Thánh",
+    "trans_50": "Holy Fire",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt lửa được Ban Phước: hồi máu và ban Hồi Phục cho đồng minh, vẫn thiêu đốt kẻ thù.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Water",
+    "trans_100": "Nước",
+    "trans_50": "Nước",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt nước thường gây Ướt Sũng, dẫn điện và dễ bị đóng thành Băng. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Water",
+    "trans_100": "Nước Thánh",
+    "trans_50": "Blessed Water",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt nước được Ban Phước giúp hồi Sinh Lực và Giáp Phép cho nhân vật đứng trên đó.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Water",
+    "trans_100": "Nước Nguyền",
+    "trans_50": "Cursed Water",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt nước bị nguyền rủa gây trạng thái Thối Rữa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Electrified Water",
+    "trans_100": "Nước Nhiễm Điện",
+    "trans_50": "Electrified Water",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt nước bị phóng điện gây sát thương Khí và Bị Choáng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blood",
+    "trans_100": "Máu",
+    "trans_50": "Máu",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt máu có thể dẫn điện, đóng băng hoặc kích hoạt Hòa Hợp Nguyên Tố cho Thuật Tử Linh. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Blood",
+    "trans_100": "Máu Thánh",
+    "trans_50": "Blessed Blood",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt máu được Ban Phước giúp hồi phục và ban trạng thái có lợi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Blood",
+    "trans_100": "Máu Nguyền",
+    "trans_50": "Cursed Blood",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt máu bị nguyền rủa (thường từ Sinh Vật Hư Không) gây trạng thái Thối Rữa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Electrified Blood",
+    "trans_100": "Máu Nhiễm Điện",
+    "trans_50": "Electrified Blood",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt máu bị phóng điện gây sát thương Khí và Bị Choáng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ice",
+    "trans_100": "Băng",
+    "trans_50": "Băng",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt băng trơn trượt dễ khiến nhân vật bị trượt ngã (trừ khi giày có đóng đinh). Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Ice",
+    "trans_100": "Băng Thánh",
+    "trans_50": "Blessed Ice",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt băng được Ban Phước tăng Kháng Nước và hồi Giáp Phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Ice",
+    "trans_100": "Băng Nguyền",
+    "trans_50": "Cursed Ice",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt băng bị nguyền rủa gây Đóng Băng và Bị Nguyền Rủa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Oil",
+    "trans_100": "Dầu",
+    "trans_50": "Dầu",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt dầu đặc làm Chậm bước đi và bùng nổ thành Lửa lớn ngay khi chạm tia lửa. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Oil",
+    "trans_100": "Dầu Thánh",
+    "trans_50": "Blessed Oil",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt dầu được Ban Phước giúp tăng Giáp Vật Lý và ban Kiên Cố.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Oil",
+    "trans_100": "Dầu Nguyền",
+    "trans_50": "Cursed Oil",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt dầu bị nguyền rủa bốc cháy thành Lửa Tử Linh khi gặp lửa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Poison",
+    "trans_100": "Độc",
+    "trans_50": "Độc",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt độc xanh gây Trúng Độc cho người sống, hồi máu cho Xác Sống và phát nổ khi gặp Lửa. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Poison",
+    "trans_100": "Độc Thánh",
+    "trans_50": "Blessed Poison",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt độc được Ban Phước mang lại hiệu ứng Hồi Phục.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Poison",
+    "trans_100": "Độc Nguyền",
+    "trans_50": "Cursed Poison",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt độc bị nguyền rủa gây Axit ăn mòn giáp và Bị Nguyền Rủa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lava",
+    "trans_100": "Dung Nham",
+    "trans_50": "Lava",
+    "category": "Surfaces & Clouds",
+    "context_description": "Bề mặt nham thạch nóng chảy đoạt mạng gần như tức thì bất kỳ ai không đạt 100% Kháng Lửa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Steam",
+    "trans_100": "Hơi Nước",
+    "trans_50": "Hơi Nước",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây hơi nước sinh ra khi Lửa gặp Nước, che khuất tầm nhìn và có thể nhiễm điện thành Mây Tĩnh Điện. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Steam",
+    "trans_100": "Hơi Nước Thánh",
+    "trans_50": "Blessed Steam",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây hơi nước được Ban Phước giúp hồi máu và giải hiệu ứng xấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Steam",
+    "trans_100": "Hơi Nước Nguyền",
+    "trans_50": "Cursed Steam",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây hơi nước bị nguyền rủa gây Thối Rữa và Bị Nguyền Rủa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Static Cloud",
+    "trans_100": "Mây Tĩnh Điện",
+    "trans_50": "Static Cloud",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây hơi nước nhiễm điện gây sát thương Khí và Bị Choáng cho ai đứng bên trong.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Static Cloud",
+    "trans_100": "Mây Tĩnh Điện Nguyền",
+    "trans_50": "Cursed Static Cloud",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây tĩnh điện bị nguyền rủa gây Choáng nặng và Bị Nguyền Rủa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Smoke",
+    "trans_100": "Khói",
+    "trans_50": "Khói",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây khói dày đặc chặn tầm nhìn thẳng, hỗ trợ ẩn nấp và phá góc bắn kẻ địch. Danh từ thường dịch ở cả hai bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blessed Smoke",
+    "trans_100": "Khói Thánh",
+    "trans_50": "Blessed Smoke",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây khói được Ban Phước giúp nhân vật đứng bên trong tự động Tàng Hình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cursed Smoke",
+    "trans_100": "Khói Nguyền",
+    "trans_50": "Cursed Smoke",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây khói bị nguyền rủa gây Mù và Ngạt Thở.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Poison Cloud",
+    "trans_100": "Mây Độc",
+    "trans_50": "Poison Cloud",
+    "category": "Surfaces & Clouds",
+    "context_description": "Đám mây khí độc lơ lửng gây Trúng Độc và phát nổ dữ dội khi bắt lửa.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Purging Wand",
+    "trans_100": "Gậy Tẩy Nguồn Cội",
+    "trans_50": "Purging Wand",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Cây đũa ma thuật của Giáo Đoàn Thần Thánh dùng để rút cạn Nguồn Cội và tiêu diệt Kẻ Thét Gào ở Hồi 1.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mask of the Shapeshifter",
+    "trans_100": "Mặt Nạ Biến Hình",
+    "trans_50": "Mask of the Shapeshifter",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Chiếc mặt nạ huyền thoại của Fane (hoặc tự chế tạo) cho phép hóa trang thành cả 4 chủng tộc để che thân phận Xác Sống và dùng kỹ năng chủng tộc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Face Ripper",
+    "trans_100": "Dao Lột Mặt",
+    "trans_50": "Face Ripper",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Dụng cụ ghê rợn lấy từ Kniles Kẻ Lột Da dùng để cắt khuôn mặt xác chết chế tạo Mặt Nạ Biến Hình.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Anathema",
+    "trans_100": "Anathema",
+    "trans_50": "Anathema",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Thanh trọng kiếm cổ đại do Tarquin rèn lại từ hai mảnh cổ vật Tộc Vĩnh Hằng, gây sát thương cực đại trong một nhát chém duy nhất trước khi vỡ nát.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Soul Jar",
+    "trans_100": "Bình Chứa Hồn",
+    "trans_50": "Soul Jar",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Chiếc bình ma thuật giam giữ linh hồn của kẻ bất tử (như Lãnh Chúa Withermoore, Gratiana, Trompdoy); đập vỡ bình sẽ chấm dứt sự bất tử của họ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Teleporter Pyramid",
+    "trans_100": "Kim Tự Tháp Dịch Chuyển",
+    "trans_50": "Teleporter Pyramid",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Bộ 4 kim tự tháp cổ cho phép dịch chuyển tức thì đến vị trí của kim tự tháp khác cùng bộ trên toàn bản đồ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Glowing Idol of Rebirth",
+    "trans_100": "Tượng Hồi Sinh Rực Sáng",
+    "trans_50": "Glowing Idol of Rebirth",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Báu vật hiếm nhận từ Dorotya trong Quán Ngầm: tự động hồi sinh ngay lập tức với đầy Sinh Lực nếu nhân vật mang trong túi bị chết.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ashen Idol of Rebirth",
+    "trans_100": "Tượng Hồi Sinh Hóa Tro",
+    "trans_50": "Ashen Idol of Rebirth",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Trạng thái đã sử dụng của Tượng Hồi Sinh Rực Sáng, có thể nạp lại bằng Cuộn Phép Hồi Sinh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Orb",
+    "trans_100": "Ngọc Nguồn Cội",
+    "trans_50": "Source Orb",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Viên ngọc chứa Nguồn Cội tinh khiết dùng để chế tạo, hồi Điểm Nguồn Cội hoặc khảm vào lỗ Cổ Ngữ lấy kỹ năng đặc biệt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Vat",
+    "trans_100": "Bể Nguồn Cội",
+    "trans_50": "Source Vat",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Thùng chứa chất lỏng Nguồn Cội đậm đặc để nạp Điểm Nguồn Cội hoặc làm vũ khí nổ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Fountain",
+    "trans_100": "Suối Nguồn Cội",
+    "trans_50": "Source Fountain",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Đài phun Nguồn Cội vô hạn cho phép nạp đầy Điểm Nguồn Cội miễn phí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Bedroll",
+    "trans_100": "Túi Ngủ",
+    "trans_50": "Bedroll",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Vật dụng sinh tồn thiết yếu giúp cả nhóm hồi đầy Sinh Lực, Giáp và nhận trạng thái Sảng Khoái ngoài giao tranh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Resurrection Scroll",
+    "trans_100": "Cuộn Phép Hồi Sinh",
+    "trans_50": "Resurrection Scroll",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Cuộn phép tiêu hao dùng để gọi đồng minh đã tử vong trở lại trận đấu tại vị trí chỉ định.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Teleportation Gloves",
+    "trans_100": "Găng Tay Dịch Chuyển",
+    "trans_50": "Teleportation Gloves",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Đôi găng tay độc nhất ở Pháo Đài Hoan Lạc cho phép thi triển Dịch Chuyển Tức Thời mà không cần học Thuật Khí.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Eternal Artefact",
+    "trans_100": "Cổ Vật Vĩnh Hằng",
+    "trans_50": "Eternal Artefact",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Mảnh cổ vật công nghệ Tộc Vĩnh Hằng dùng để cường hóa vĩnh viễn vũ khí, áo giáp hoặc chế tạo đồ hiếm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tyrant's Armour",
+    "trans_100": "Bộ Giáp Bạo Chúa",
+    "trans_50": "Tyrant's Armour",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Bộ giáp bị nguyền rủa của Braccus Rex rải rác khắp đảo Mắt Tử Thần; chỉ hóa giải lời nguyền khi mặc đủ bộ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Captain's Armour",
+    "trans_100": "Giáp Thuyền Trưởng",
+    "trans_50": "Captain's Armour",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Một trong Bốn Cổ Vật Rivellon gắn với Thuyền Trưởng Sech Zapor, chuyên Khống Chế Tâm Trí và tăng Mặc Cả, Thuyết Phục, Vận May.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vulture Armour",
+    "trans_100": "Giáp Kền Kền",
+    "trans_50": "Vulture Armour",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Một trong Bốn Cổ Vật Rivellon gắn với Người Mai Táng Của Duna, ban đôi cánh vĩnh viễn và tăng mạnh sát thương Địa Thế Cao.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Contamination Armour",
+    "trans_100": "Giáp Nhiễm Độc",
+    "trans_50": "Contamination Armour",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Một trong Bốn Cổ Vật Rivellon gắn với Daeyena, miễn nhiễm Độc và phóng bào tử phát nổ khi chiến đấu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Devourer Armour",
+    "trans_100": "Giáp Kẻ Nuốt Chửng",
+    "trans_50": "Devourer Armour",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Bộ giáp nặng huyền thoại mạnh nhất trong Bốn Cổ Vật Rivellon, đánh dấu con mồi để tung đòn tất trúng và hồi toàn bộ hồi chiêu khi kết liễu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Relics of Rivellon",
+    "trans_100": "Bốn Cổ Vật Rivellon",
+    "trans_50": "Relics of Rivellon",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Gói Quà Tặng số 5 bổ sung 4 tuyến nhiệm vụ săn 4 bộ giáp cổ đại huyền thoại cùng trùm rồng bất tử mới.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Four Relics of Rivellon",
+    "trans_100": "Bốn Cổ Vật Rivellon",
+    "trans_50": "Four Relics of Rivellon",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Tên đầy đủ của gói mở rộng miễn phí Relics of Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lockpick",
+    "trans_100": "Chìa Khóa Vạn Năng",
+    "trans_50": "Lockpick",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Dụng cụ phá khóa cửa và rương (Xác Sống có thể dùng chính ngón tay xương thay cho Chìa Khóa Vạn Năng).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Identifying Glass",
+    "trans_100": "Kính Giám Định",
+    "trans_50": "Identifying Glass",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Kính lúp chuyên dụng kết hợp với Học Thức để giải mã chỉ số ẩn của trang bị nhặt được.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Skillbook",
+    "trans_100": "Sách Kỹ Năng",
+    "trans_50": "Skillbook",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Cuốn sách tiêu hao giúp nhân vật học vĩnh viễn một kỹ năng mới.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Azurite Flint",
+    "trans_100": "Đá Lửa Thanh Ngọc",
+    "trans_50": "Azurite Flint",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Vật liệu nâng cấp vũ khí từ thương nhân Bốn Chị Em (gói Hàng Hiếm Nguồn Cội).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Diamond Dust",
+    "trans_100": "Bụi Kim Cương",
+    "trans_50": "Diamond Dust",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Vật liệu nâng cấp trang sức từ thương nhân Bốn Chị Em (gói Hàng Hiếm Nguồn Cội).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Quicksilver",
+    "trans_100": "Thủy Ngân Bạc",
+    "trans_50": "Quicksilver",
+    "category": "Items, Artifacts & Relics",
+    "context_description": "Vật liệu nâng cấp giáp từ thương nhân Bốn Chị Em (gói Hàng Hiếm Nguồn Cội).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Song of Nature",
+    "trans_100": "Khúc Ca Thiên Nhiên",
+    "trans_50": "Song of Nature",
+    "category": "Gift Bag Features",
+    "context_description": "Tên gói Quà Tặng số 2 gồm các tính năng tiện ích như Vườn Thảo Dược, Gương Ma Thuật Pháo Đài Hoan Lạc và Chạy Không Nghỉ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Order and Magic",
+    "trans_100": "Trật Tự Và Ma Thuật",
+    "trans_50": "Order and Magic",
+    "category": "Gift Bag Features",
+    "context_description": "Tên gói Quà Tặng số 3 gồm Sức Mạnh Thú Triệu Hồi, Xáo Trộn Chiến Đấu, Chín Mạng Sống và Sắp Xếp Hành Trang.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sourcerous Sundries",
+    "trans_100": "Hàng Hiếm Nguồn Cội",
+    "trans_50": "Sourcerous Sundries",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng thêm nhóm thương nhân Bốn Chị Em bán nguyên liệu nâng cấp đồ độc nhất lên bằng cấp nhân vật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Endless Runner",
+    "trans_100": "Chạy Không Nghỉ",
+    "trans_50": "Endless Runner",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng thêm nút bật/tắt tăng tốc độ chạy của cả nhóm ngoài giao tranh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fort Joy Magic Mirror",
+    "trans_100": "Gương Ma Thuật Pháo Đài Hoan Lạc",
+    "trans_50": "Fort Joy Magic Mirror",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng đặt thêm một chiếc Gương Ma Thuật ngay trong Đấu Trường Pháo Đài Hoan Lạc để tẩy điểm sớm từ Hồi 1.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "8 Action Points",
+    "trans_100": "8 Điểm Hành Động",
+    "trans_50": "8 Action Points",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng nâng giới hạn Điểm Hành Động tối đa cơ bản của nhân vật lên 8.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Crafter's Kit",
+    "trans_100": "Bộ Đồ Nghề Chế Tác",
+    "trans_50": "Crafter's Kit",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng bổ sung hàng loạt công thức chế tác và vật phẩm thủ công mới.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Herb Gardens",
+    "trans_100": "Vườn Thảo Dược",
+    "trans_50": "Herb Gardens",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng cho phép trồng thảo dược trong xô đất để thu hoạch lâu dài.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Combat Randomiser",
+    "trans_100": "Xáo Trộn Chiến Đấu",
+    "trans_50": "Combat Randomiser",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng gán ngẫu nhiên các hào quang và hiệu ứng đặc biệt cho kẻ địch để tăng tính bất ngờ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Animal Empathy",
+    "trans_100": "Thấu Hiểu Loài Vật",
+    "trans_50": "Animal Empathy",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng cho phép mọi nhân vật tự động nói chuyện được với động vật mà không cần lấy Thiên Phú Bạn Loài Vật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source Meditation",
+    "trans_100": "Thiền Định Nguồn Cội",
+    "trans_50": "Source Meditation",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng tự động nạp đầy Điểm Nguồn Cội cho cả nhóm mỗi khi dùng Túi Ngủ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "From the Ashes",
+    "trans_100": "Hồi Sinh Từ Tro Tàn",
+    "trans_50": "From the Ashes",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng tự động hồi sinh toàn bộ đồng minh đã chết mỗi khi dùng Túi Ngủ ngoài giao tranh.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Improved Organisation",
+    "trans_100": "Sắp Xếp Hành Trang Thông Minh",
+    "trans_50": "Improved Organisation",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng tặng bộ túi phân loại tự động cho chìa khóa, thuốc, cuộn phép và sách.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hagglers",
+    "trans_100": "Bậc Thầy Mặc Cả Nhóm",
+    "trans_50": "Hagglers",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng áp dụng chỉ số Mặc Cả và Thái Độ tốt nhất của cả nhóm khi giao dịch.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nine Lives",
+    "trans_100": "Chín Mạng Sống",
+    "trans_50": "Nine Lives",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng biến chú Mèo Đen thành bạn đồng hành có còi gọi, tránh bị chết vĩnh viễn quá sớm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pet Power",
+    "trans_100": "Sức Mạnh Thú Triệu Hồi",
+    "trans_50": "Pet Power",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng cho phép dùng các phép Truyền Lực nguyên tố lên mọi sinh vật triệu hồi thay vì chỉ Hiện Thân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Divine Talents",
+    "trans_100": "Thiên Phú Thần Thánh",
+    "trans_50": "Divine Talents",
+    "category": "Gift Bag Features",
+    "context_description": "Tính năng Gói Quà Tặng bổ sung 8 Thiên Phú hoàn toàn mới như Bất Khuất, Chu Kỳ Ma Thuật, Kẻ Bắt Hồn và Đấu Sĩ Đấu Trường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sourceress",
+    "trans_100": "Phù Thủy Nguồn",
+    "trans_50": "Sourceress",
+    "category": "Lore & Cosmology",
+    "context_description": "Nữ Phù Thủy Nguồn sở hữu năng lực vận dụng Nguồn Cội trong thế giới Rivellon.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Source-Infused",
+    "trans_100": "Thấm Đẫm Nguồn Cội",
+    "trans_50": "Source-Infused",
+    "category": "Statuses",
+    "context_description": "Trạng thái hoặc đặc tính của sinh vật hay vật phẩm mang năng lượng Nguồn Cội cường hóa.",
+    "do_not_translate": true
+  }
+]
