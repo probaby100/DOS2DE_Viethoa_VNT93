@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v3.6.117.3735.23-2ea44f?style=flat-square" alt="Phiên bản: v3.6.117.3735.23">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v3.6.117.3735.24-2ea44f?style=flat-square" alt="Phiên bản: v3.6.117.3735.24">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-v3.6.117.3735%20%28Steam%20%26%20GOG%29-0969da?style=flat-square" alt="Tương thích: v3.6.117.3735 (Steam & GOG)">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2892.327%20chu%E1%BB%97i%29-8250df?style=flat-square" alt="Độ phủ: 100% (92.327 chuỗi)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -23,7 +23,7 @@
 | Hạng mục | Thông tin |
 | :--- | :--- |
 | **Tựa game hỗ trợ** | *Divinity: Original Sin 2 — Definitive Edition* (`v3.6.117.3735`, tương thích cả **Steam** và **GOG**) |
-| **Độ phủ bản dịch** | **`92.327` chuỗi (`100%`)** — trọn bộ hội thoại theo đồ thị (`5.085` hội thoại), đủ **4 nhánh xưng hô giới tính Nam/Nữ** (`8.786` nhánh `m2f`, `8.630` nhánh `f2f`), phụ đề cắt cảnh (`.lsx`), nhật ký, sách lore và giao diện/kỹ năng |
+| **Độ phủ bản dịch** | **`92.327` chuỗi (`100%`)** — trọn bộ hội thoại theo đồ thị (`5.085` hội thoại), đủ **4 nhánh xưng hô giới tính Nam/Nữ** (`8.717` nhánh `m2f`, `8.562` nhánh `f2f`), phụ đề cắt cảnh (`.lsx`), nhật ký, sách lore và giao diện/kỹ năng |
 | **Chế độ ngôn ngữ** | **`TIẾNG VIỆT 100`** • **`TIẾNG VIỆT 50`** • **`ENGLISH`** *(chuyển trực tiếp ngay trong game)* |
 | **Phông chữ Tiếng Việt** | **`Be Vietnam Pro`** *(mặc định, hiện đại)* & **`Quadraat`** *(phông gốc DOS2 Việt hóa đủ 134/134 dấu)* + hỗ trợ tự thêm phông `.ttf` |
 | **Cơ chế cài đặt** | Không ghi đè tệp `DefEd/Data/` gốc • **0 tệp `.exe`** • 100% Offline • Tương thích Norbyte Script Extender (`DXGI.dll`), ReShade & Workshop |
@@ -32,9 +32,9 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Biên dịch mới sạch 100% (`v2.0`):**
+- **Biên dịch mới sạch 100% & Thẩm định xưng hô 16 thấu kính (`v2.1`):**
   - Toàn bộ **`92.327` chuỗi** được biên dịch mới từ nguồn `English.pak` kết hợp đồ thị ngữ cảnh hội thoại và chuẩn từ điển đối chiếu [Divinity Wiki](https://divinity.fandom.com/wiki/Divinity:_Original_Sin_II) (`638` thuật ngữ cốt lõi), đảm bảo văn phong Rivellon hiện đại dễ hiểu, sạch văn dịch máy & Hán-Việt cổ, khóa liên tục xưng hô xuyên suốt mọi nhánh thoại.
-  - Qua hậu kiểm đồng âm UI/phím tắt (`EN + ZH + JP`) và hậu kiểm ngữ dụng tường lửa `0-CJK` nhằm đảm bảo chính xác tuyệt đối số ít/nhiều, phím tắt và sắc thái nhân vật.
+  - Qua hậu kiểm đồng âm UI/phím tắt (`EN + ZH + JP`), hậu kiểm ngữ dụng tường lửa `0-CJK`, và đợt rà soát chuyên sâu **16 thấu kính xưng hô** đối chiếu trực tiếp dữ liệu hệ thống `.lsj`/`RootTemplates` (`9.405` nhân vật, `131.232` cạnh đồ thị hội thoại thật) cùng 4 gói ngôn ngữ chính thức (`German`, `Russian`, `Japanese`, `Chinese`).
 - **3 chế độ ngôn ngữ trong một gói duy nhất:**
   - **`TIẾNG VIỆT 100`:** Việt hóa trọn vẹn 100% cốt truyện, hội thoại, kỹ năng, vật phẩm, địa danh và giao diện.
   - **`TIẾNG VIỆT 50`:** Hội thoại và cốt truyện bằng tiếng Việt tự nhiên; giữ nguyên tên riêng, địa danh, phe phái, kỹ năng, trạng thái và thuật ngữ gốc tiếng Anh (`0` lặp nghĩa song ngữ) để tiện tra Wiki / build nhân vật.
@@ -113,6 +113,14 @@
 ## 📜 Lịch sử cập nhật
 
 <details open>
+<summary><b>v3.6.117.3735.24 / v2.1 (29/12/2026) — Rà soát & Chuẩn hóa Xưng hô 16 Thấu kính Toàn kho</b></summary>
+
+- Rà soát chuyên sâu **16 thấu kính xưng hô, vai vế, số ít/nhiều và ma trận 4 khe giới tính** trên toàn bộ `92.327` chuỗi, kết hợp CSDL hệ thống (`9.405` nhân vật/nhóm, `4.583` hội thoại, `131.232` cạnh đồ thị thật gồm `15.137` nút hội tụ hình thoi) và đối chiếu ngữ pháp 4 ngôn ngữ chính thức (`DE/RU/JP/ZH`).
+- Hiệu chỉnh chính xác **`212` chuỗi** trên cả hai bản **`TIẾNG VIỆT 100`** & **`TIẾNG VIỆT 50`** (đồng bộ đủ 4 khe `m2m/m2f/f2m/f2f`): khép kín toàn tuyến nữ tư tế `Gratiana` (`ta - con`), dàn trẻ em `Big Tomorrah` / `Pom-pom` / `Han` (`cháu`) và cô bé móc túi `Trina` (`em - anh/chị`), bổ sung nhánh nữ `m2f/f2f` còn thiếu của `Malady`, chuẩn hóa các ca xung đột nội dòng, đại từ loại trừ `bọn ta / chúng tôi` vs `chúng ta`, số nhiều `các ngươi` và phụ đề cắt cảnh `EndMovie`.
+- Bảo toàn 100% diễn xuất đúng ngữ cảnh (`358` bẫy dương tính giả được xác minh & khóa sổ cái), vượt qua trọn bộ kiểm định hồi quy `.issubset`, `0` lỗi kỹ thuật/văn phong và `0` điểm trôi đại từ trên `7.403` chuỗi đồ thị.
+</details>
+
+<details>
 <summary><b>v3.6.117.3735.23 / v2.0 (25/12/2026) — Biên dịch lại sạch 100% theo chuẩn mới & Hậu kiểm tường lửa 0-CJK</b></summary>
 
 - Biên dịch lại sạch **100% (`92.327` chuỗi)** song bản **`TIẾNG VIỆT 100`** và **`TIẾNG VIỆT 50`** từ nguồn `English.pak` theo kiến trúc `O(1)` 3 làn chống tràn ngữ cảnh, giữ khóa thuật ngữ cốt lõi (`Nguồn Cội`, `Phù Thủy Nguồn`, `Pháo Đài Hoan Lạc`) cùng bộ `638` thuật ngữ đối chiếu Divinity Wiki.
